@@ -1,0 +1,16 @@
+{
+  "total_raw": 346,
+  "dup_title": 116,
+  "no_date": 0,
+  "too_old": 110,
+  "gate1_fail": 84,
+  "gate2_fail": 26,
+  "passed": 10,
+  "gate2_samples": [
+    "Air Products Reaches a Fresh One-Year High at $319.04 - 24/7 Wall St.",
+    "Air Products to Speak at Goldman Sachs Industrials and Materials Conference on December 2 - TradingV",
+    "Air Products & Chemicals Inc. stock rises Friday, still underperforms market - MarketWatch",
+    "Analysts Offer Insights on Industrial Goods Companies: DSV A/S (GB:0JN9), CH Robinson (CHRW) and ITM",
+    "ITM Power buys compression assets from insolvent hydrogen refuelling player - gasworld"
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T16:36:05.774473Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hyundai-2026-11-29-001",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Hyundai Motor Group Surpasses 35.4 Million km in California Testing - 조선일보",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUWx1b3Atb2sxVG9mUnhYN3FrdjVLVjBLOGNJZmgtX28wQjVHaWpQaE5ERkxMOEhGdDRQWGJGTDZwLWgzZXZYdzdHY2dmb1ctam01ejFiVmM1eHNTUFoxQURPQUNRSWxqTVlvTS1jOVpMWG1WNUVmeVhQNkRBUzFfYkhtQWFjTWQ4?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-11-29-006",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Cost Advantage Analysis: A Look Inside China’s Leading Alkaline Electrolyzer Production Base - Carroll County Mirror-Democrat",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "electrolyzer_capacity"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQckEyUEltWUpKeU9xSWlOd052ZmVLMXhReFRZZjQ2VUQ3QnBfSHhCS0VZNFlZU1lkWTdSS2VsclFCTmQyMDRhTXFGOUpTZEdmWl96c0lnOVVxeTJJYjFwd3IteDRUVkdTQnNmc2Y3SGFJa3BOZ1RNZFU2Z3hQblJKYkhNWjlrNjJUalBmSkRvRWVSeER1NVJKbFFmY3RGQk84Y1ZuSzhpU2JlaFRiQjZOR29lR0wwdTA?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "hyundai-2026-11-29-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "South Korea approves 2.2 trillion won financing for Hyundai’s AI computing project - Superpower Daily",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRGxNSWN6VHRQU3VrOWhkQUxuV2l6LURpR3k2bG1LTEZaZjJ3VG9kWjVFbXFYZGZCQk9aVXRVcWFJclRqYVdkODlEUUY4ZEd1bjV0WmVrMzFTN2FiaVVrQWJrNHFHdERCQVlyVEFfTVhmRG4yOEJlNGJkdmwyYTlKQkhOYVlMbXVYb3h1Zk9qekpNVXhCOGlSMWcwazh5WU0tYk1RSU9kWVZoSnJmSlBYTmJISmEzM3M?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "hyundai-2026-11-29-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hyundai previews 2027 Ioniq M budget electric SUV with CATL battery swap at Guangzhou Auto - CarNewsChina.com",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOVFOZVp5ekxyT1hGZUhETHVCdjBXMTBqdGhvQTl4NGRac0JvbGVIanpQOVJZSks5elVtM2U4Q29fREE1ZWxfT1gxZWlxa3FXd3lESVJOcjB2ODFkQWwtdGNqaWJpeUJObWxfSXQyNTdOQmNnS0xkLUcwcnQ2anRKVlZkVDhsNE9zUDRkckEtaUFsTDZ5Yl83bGJRRTVxV0hoUDhzRlV4ejJUS3FCeTZIVnFYd0RISXZUZ3ZiUjhtZG1GY2pYdnc?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "hyundai-2026-11-29-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hyundai Glovis's 10,800-Car Carrier Doubles Profits - 조선일보",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNclowUjlabXFVcVducHpYUzYyVEh3ZVBqMnd0TF9IUV9xUDBtbEVROW94Yl82OVJWZUNjOVoyUjZSQ3BIRm1zSmtNTkJ3bUJfQUU3aEVjbXJWZWtZM2RRcjhCck1tYUxWSDZENzdwQWxXWl83NFlmNHVBUHN2elkxY05OX1FhaXRt?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "electrolyzer_capacity": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 1.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 7,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 5,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "hyundai",
+        "count": 5
+      },
+      {
+        "id": "itm_power",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "electrolyzer_capacity",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 346,
+    "dup_title": 116,
+    "too_old": 110,
+    "gate1_blocked": 84,
+    "gate2_blocked": 26,
+    "passed": 10,
+    "pass_rate": "4.3%",
+    "gate2_block_rate": "11.3%",
+    "gate2_samples": [
+      "Air Products Reaches a Fresh One-Year High at $319.04 - 24/7 Wall St.",
+      "Air Products to Speak at Goldman Sachs Industrials and Materials Conference on December 2 - TradingV",
+      "Air Products & Chemicals Inc. stock rises Friday, still underperforms market - MarketWatch",
+      "Analysts Offer Insights on Industrial Goods Companies: DSV A/S (GB:0JN9), CH Robinson (CHRW) and ITM",
+      "ITM Power buys compression assets from insolvent hydrogen refuelling player - gasworld"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 7 則事件，焦點為現代汽車、ITM Power相關動態：「Hyundai Motor Group Surpasses 35.4 Million km in Californ...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Hyundai Motor Group Surpasses 35.4 Million km in California Testing - 조선일보",
+        "level": "green"
+      },
+      {
+        "text": "Cost Advantage Analysis: A Look Inside China’s Leading Alkaline Electrolyzer ...（電解槽產能）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
