@@ -1,0 +1,16 @@
+{
+  "total_raw": 328,
+  "dup_title": 70,
+  "no_date": 0,
+  "too_old": 108,
+  "gate1_fail": 88,
+  "gate2_fail": 29,
+  "passed": 33,
+  "gate2_samples": [
+    "ITM Power buys compression assets from insolvent hydrogen refuelling player - gasworld",
+    "Siemens Energy Modernizes Global Workforce Planning Using Standardized Data and Artificial Intellige",
+    "Siemens Energy and Siemens Gamesa adopt Omterra brand - Windtech International",
+    "Siemens Energy shares jump 8%, extend gains for third day; JPMorgan upgrades after results - CNBC TV",
+    "Brokerages bullish on Siemens Energy India after Q4 beat, strong outlook - Business Standard"
+  ]
+}

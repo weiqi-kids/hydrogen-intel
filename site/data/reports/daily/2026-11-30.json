@@ -1,0 +1,218 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T20:36:57.818418Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "toyota-2026-11-30-022",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Toyota’s October global sales fall 6.3% as production declines 9.4% - CBT News",
+      "companies": [
+        "toyota"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2OFVEbWlCTzFzSGljYVVJV29QYnlEZjF4aThnMzJmYldRLVBNb2hkYWZERHIxc2hFOXpUUmFBWlB2a2VhX3RMRTd0OFlpTXIzUlNjVTFJOFc1VzQ4MXNGZmdWWXg?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "itm_power-2026-11-30-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "ITM Power announces the acquisition of Resato Hydrogen, approximately €3m - Hydrogen Central",
+      "companies": [
+        "itm_power"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUFNSQ3JtVl9LLTVUcnZ4MjJtaVZIU0xHVTZLbzE3aVFOVGdDYXc1NDBqMDVjRl94OGt4UHpMTFBlUEhsbG5MR3c3Y3NKMkJuTVY0RDdHb2UxQXVoTkRFa3RYbkxZQzNLbUlOS1ZpVno0QmMtOVNnZVVfWWhSbTBVNDdfTEtIcFRYVGNQd1QwcURfVElfbUx6TEFxN3hMV0xIWkp1RA?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "itm_power-2026-11-30-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "ITM Power acquires Resato Hydrogen Technology assets for around €3m - energynews.pro",
+      "companies": [
+        "itm_power"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWUIxRGNIWndlRUtlNDhRNVAtUDBWbDNkUF9jMkg2Vm9YQzE0eE1zNm9Ea1RJNUtZVXcyYTZGdmtsRkJnYXl3dzk3ei1rVzU1RXFNcG5KbkJPeXFzOU1Hb3RkeHo3Wnp6SHNiYkdhWk9taEMxUDQ1UXczT1ozT3FHUl9GT2FOa2N5bm5kblBOTEJrSFRXQllB?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "siemens_energy-2026-11-30-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Siemens Energy lands $1.5 billion Saudi power grid deal, to expand local factory - Reuters",
+      "companies": [
+        "siemens_energy"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdnUtdUdMc2plTnpZanV3bWFRaVVRc2hNZ1liS1duZXQwZmFUWWVtMlZ4d1loNXo1eEtMaFBibnpMZlNhTm9vcnFzWldwVEkxVnlpMW4xakhwbW5fd09XNXdkRUR6STFwdms4M21yb3hZVHJzWkFRTkcxSHVWZ2NGUTFHRlZ0OXBCb2NGUTEtYlR0aFlhSmF2M3piU1pvVENoZ1R0eTZwMFBfUHhRZl9YeE1tS0xyLWFUMndhVXpxbkdHd0Nj?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "siemens_energy-2026-11-30-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Siemens Energy signs $1.5B Saudi power grid deal (SMEGF:OTCMKTS) - Seeking Alpha",
+      "companies": [
+        "siemens_energy"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcDNIQllYbXZabkFybWUyZjJHUUdHbklMbUVTT1NtajlSWTZjNWl2OVFUMkZRTkd0R1lQS1ZVODlrNzhfM0RXSDkzM2NhMmdtU0JuR0d3LXVkOVRkN2V1cFViSllfTm1mUDJzZUhleEhtUHNYc3VfRGVTbnNnWUFWTURZQWZNUHZrN0o1ZHk1R2pKLWw3RHhKdkRTcHZwUzFjMmxqdTZ4cw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "electrolyzer_capacity": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "green_hydrogen_cost": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "fuel_cell_vehicle": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 31,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 28,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "siemens_energy",
+        "count": 13
+      },
+      {
+        "id": "hyundai",
+        "count": 5
+      },
+      {
+        "id": "toyota",
+        "count": 5
+      },
+      {
+        "id": "itm_power",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "green_hydrogen_cost",
+        "count": 5
+      },
+      {
+        "id": "electrolyzer_capacity",
+        "count": 2
+      },
+      {
+        "id": "fuel_cell_vehicle",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 328,
+    "dup_title": 70,
+    "too_old": 108,
+    "gate1_blocked": 88,
+    "gate2_blocked": 29,
+    "passed": 33,
+    "pass_rate": "12.8%",
+    "gate2_block_rate": "11.2%",
+    "gate2_samples": [
+      "ITM Power buys compression assets from insolvent hydrogen refuelling player - gasworld",
+      "Siemens Energy Modernizes Global Workforce Planning Using Standardized Data and Artificial Intellige",
+      "Siemens Energy and Siemens Gamesa adopt Omterra brand - Windtech International",
+      "Siemens Energy shares jump 8%, extend gains for third day; JPMorgan upgrades after results - CNBC TV",
+      "Brokerages bullish on Siemens Energy India after Q4 beat, strong outlook - Business Standard"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 31 則事件，焦點為西門子能源、現代汽車、豐田相關動態：「Toyota’s October global sales fall 6.3% as production dec...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Toyota’s October global sales fall 6.3% as production declines 9.4% - CBT News",
+        "level": "green"
+      },
+      {
+        "text": "ITM Power announces the acquisition of Resato Hydrogen, approximately €3m - H...",
+        "level": "green"
+      },
+      {
+        "text": "綠氫成本話題出現 5 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
