@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T05:08:02.581713Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hyundai-2026-12-02-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hyundai Motor Group — Wins US-Korea Business Alliance Award - The Korea Daily",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY1ZZZURKQUZmOXRyVjZkOUhMNEQwVVBSVkZSMm54WU5xbXJFd3ZnRXZjREhhWmtXM2lCVkRhRm1ONlRjUElJU3Y3blpCVE84ZWN6MHdLdHlNaVZIOUJFYzdlN0ROWU4zRjRvMmlyNkY2Z2VaSG5XLWtWbWFGbEhBaXo4dVJDUkVEdlI4Sw?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "hyundai-2026-12-02-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "AmCham Awards Hyundai Motor Group, SK Group, and Samsung Electronics for Korea-U.S. Economic Cooperation - 조선일보",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOREJhWnVsLXNnV213bndkbjFibmpieFlIOWZHenh5Wi1UU2IxMFBxY0w1dGw2N0duRXZQblQ5VHJ2aTFiZV9jN0NjVkkzQVhSRlIzLWlkLXpPbDhfM3VIaFNmZWtpeHYyczhjZlFxeTFfV0NzVGVzZ0NRR05ldlFfTy0wd1ZaS191?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "hyundai-2026-12-02-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hyundai Motor Group Wins Korea-U.S. Business Alliance Award - Businesskorea",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "electrolyzer_capacity"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRVTNlYTZ6aXJPems0TmhlWXlpR2NMbDdJeHJEZVBnWlJ6ZEZ5SmZac3JmbHFJRnJnTWxoWXluNmUwRDlnQTA1Z243bzRkZU5yLTRKQUhXYjJOdS1JNmZLQ01HVjhTc05QWmpvRlFxaUwzU2dT?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "hyundai-2026-12-02-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hyundai Motor Group Honored with Inaugural U.S.-Korea Business Alliance Award for Advancing Economic Partnership - hyundai.com",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZZ2lPYWVSOU5QNXFEMEZaNlJ1eXZIWVl6T2I1RHNhbU9FMGZuQWYweTVUX0xjQ2xUQUNSZHVkQXVNaDNXYTNGWHZFOU9xOWVOWHdSTmhZaTRnVzA0NUpLWFo0R2Q4aEkwQVo4TWN1OEI?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "electrolyzer_capacity": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 4,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 4,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "hyundai",
+        "count": 4
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "electrolyzer_capacity",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 351,
+    "dup_title": 103,
+    "too_old": 99,
+    "gate1_blocked": 94,
+    "gate2_blocked": 35,
+    "passed": 20,
+    "pass_rate": "8.1%",
+    "gate2_block_rate": "14.1%",
+    "gate2_samples": [
+      "Here's Why You Should Retain Air Products Stock in Your Portfolio - TradingView",
+      "Air Products Reaches a Fresh One-Year High at $319.04 - 24/7 Wall St.",
+      "Air Products & Chemicals Inc. stock rises Friday, still underperforms market - MarketWatch",
+      "NEL ASA (D7GA.HM) valuation measures and financial statistics - Yahoo Finance UK",
+      "NEL ASA (D7GA.MU) Seasonal returns chart - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 4 則事件，焦點為現代汽車相關動態：「Hyundai Motor Group — Wins US-Korea Business Alliance Awa...」。主要關注主題為電解槽產能，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Hyundai Motor Group — Wins US-Korea Business Alliance Award - The Korea Daily",
+        "level": "green"
+      },
+      {
+        "text": "AmCham Awards Hyundai Motor Group, SK Group, and Samsung Electronics for Kore...",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

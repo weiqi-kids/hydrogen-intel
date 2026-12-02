@@ -1,0 +1,16 @@
+{
+  "total_raw": 351,
+  "dup_title": 103,
+  "no_date": 0,
+  "too_old": 99,
+  "gate1_fail": 94,
+  "gate2_fail": 35,
+  "passed": 20,
+  "gate2_samples": [
+    "Here's Why You Should Retain Air Products Stock in Your Portfolio - TradingView",
+    "Air Products Reaches a Fresh One-Year High at $319.04 - 24/7 Wall St.",
+    "Air Products & Chemicals Inc. stock rises Friday, still underperforms market - MarketWatch",
+    "NEL ASA (D7GA.HM) valuation measures and financial statistics - Yahoo Finance UK",
+    "NEL ASA (D7GA.MU) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}
