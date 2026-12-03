@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-03",
+  "date_range": {
+    "start": "2026-11-27",
+    "end": "2026-12-03"
+  },
+  "generated_at": "2026-12-03T09:33:39.864231Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "chart-2026-11-27-014",
+      "date": "2026-11-27",
+      "title": "thyssenkrupp nucera AG & Co (NCH2.MU) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "importance_score": 0.7
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "electrolyzer_capacity": {
+      "this_week": 5,
+      "last_week": 4,
+      "week_over_week_change": "+25%",
+      "sentiment_this_week": 0.2
+    },
+    "green_hydrogen_cost": {
+      "this_week": 8,
+      "last_week": 21,
+      "week_over_week_change": "-62%",
+      "sentiment_this_week": 0.0
+    },
+    "fuel_cell_vehicle": {
+      "this_week": 1,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "itm_power": {
+      "event_count": 12,
+      "sentiment_avg": -0.05,
+      "rank": 3
+    },
+    "siemens_energy": {
+      "event_count": 18,
+      "sentiment_avg": 0.06,
+      "rank": 2
+    },
+    "chart": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "thyssenkrupp_nucera": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "hyundai": {
+      "event_count": 28,
+      "sentiment_avg": -0.07,
+      "rank": 1
+    },
+    "toyota": {
+      "event_count": 10,
+      "sentiment_avg": -0.15,
+      "rank": 4
+    },
+    "air_products": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 132,
+        "last": 162,
+        "change_pct": -18.5
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-11-27",
+      "event_count": 37,
+      "sentiment_avg": -0.03
+    },
+    {
+      "date": "2026-11-28",
+      "event_count": 6,
+      "sentiment_avg": -0.08
+    },
+    {
+      "date": "2026-11-29",
+      "event_count": 10,
+      "sentiment_avg": 0.4
+    },
+    {
+      "date": "2026-11-30",
+      "event_count": 34,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-01",
+      "event_count": 14,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-02",
+      "event_count": 19,
+      "sentiment_avg": -0.03
+    },
+    {
+      "date": "2026-12-03",
+      "event_count": 12,
+      "sentiment_avg": -0.25
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-11-27 ~ 2026-12-03）共 132 則事件，重點為「thyssenkrupp nucera AG & Co (NCH2.MU) Seasonal ...」。綠氫成本、電解槽產能、燃料電池車為本週焦點話題。",
+    "watchlist": [
+      {
+        "company": "ITM Power",
+        "reason": "本週出現 12 則相關事件且情緒偏負面，需特別關注。"
+      },
+      {
+        "company": "西門子能源",
+        "reason": "本週出現 18 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "現代汽車",
+        "reason": "本週出現 28 則相關事件且情緒偏負面，需特別關注。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

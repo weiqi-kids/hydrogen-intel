@@ -1,0 +1,16 @@
+{
+  "total_raw": 351,
+  "dup_title": 81,
+  "no_date": 0,
+  "too_old": 116,
+  "gate1_fail": 92,
+  "gate2_fail": 32,
+  "passed": 30,
+  "gate2_samples": [
+    "Transcript : Air Products and Chemicals, Inc. Presents at Goldman Sachs Industrials and Materials Co",
+    "Here's Why You Should Retain Air Products Stock in Your Portfolio - TradingView",
+    "Air Products at Goldman Sachs conference: focus turns to core growth - Investing.com Canada",
+    "Nel ASA (NLLSF) Seasonal returns chart - Yahoo Finance UK",
+    "NEL ASA (D7GA.HM) valuation measures and financial statistics - Yahoo Finance UK"
+  ]
+}
