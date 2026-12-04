@@ -1,0 +1,16 @@
+{
+  "total_raw": 347,
+  "dup_title": 93,
+  "no_date": 0,
+  "too_old": 93,
+  "gate1_fail": 87,
+  "gate2_fail": 43,
+  "passed": 31,
+  "gate2_samples": [
+    "Air Products Appoints Ben Hussa Chief Financial Officer - Air Products",
+    "Air Products (APD) Names Benjamin Hussa CFO Effective January 1 - TradingView",
+    "Air Products names Ben Hussa as CFO starting January 2027 - Investing.com",
+    "Air Products Names Ben Hussa CFO, Effective January 2027 - kalkine.com",
+    "Air Products CFO Melissa Schaeffer to Resign Dec. 31, Treasurer Ben Hussa Named Successor - MLQ.ai"
+  ]
+}

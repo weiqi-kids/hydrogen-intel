@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T16:30:56.257332Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "air_liquide-2026-12-04-006",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Green Hydrogen Market Forecast to Grow from $7.6 Billion (2026) to $62.8 Billion by 2033, Profiling Linde, Air Liquide, Air Products, Plug Power, TotalEnergies & Other Key Players - Supply Chain Digital",
+      "companies": [
+        "air_liquide",
+        "air_products",
+        "linde",
+        "plug_power"
+      ],
+      "related": {
+        "customers": [
+          "plug_power"
+        ],
+        "suppliers": [
+          "air_liquide",
+          "air_products",
+          "linde"
+        ]
+      },
+      "topics": [
+        "green_hydrogen_cost"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tTklZX3BhUjBNZmhob3ZsUXNjWHIxWmZrVjFSczhPb0ZjQ1pPUzAxTlV5RHFBa0xqR2hMUjRTdEcxQmRqVHplT0F6bGVVUjVubmU0dXJueXk3UTJLRzlZaThn?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "air_products-2026-12-04-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Air Products and Chemicals, Inc. Announces Chief Financial Officer Transition - Nasdaq",
+      "companies": [
+        "air_products"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU3NBeTRkc2pWYUw3ODBHWWdZX1p4WXUxLUNqVTV1SGFiZ1NsVWRMVHZhSGxMZzBVZWlhLUJGc1ZFWnZ0eTdvUG5hQnpWNUZrVThKSkZPSnh1eWtzX05VTmt0dzhycUktSFlpM1d5V2VFSVBjQnVhZ1R1ZFY0cVBXVDJza0hOYmFHZ29XcnNvZUFNWlV2SzgzNFRFMVN3VnRkZnNCMjlwdTY1ZHM?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "air_products-2026-12-04-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Air Products appoints Ben Hussa as Chief Financial Officer - gasworld",
+      "companies": [
+        "air_products"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUG5vQzVKa3UwOEFDMkM0eEdKRlYtanBzMjVsTV9zYldFTGQwa1VIOFd2bWlDczQtdVA1QS1jUzNFSHMySzJmamdtTGlkLWVYVTV3ZnVWeUlTdnpXTS1vS3k2ajhoZU0yOEhLVWRwN3VjWWQ5ZjBNU1lZMldiWjVFMDZMNlBWc01SNG5sWU1PTXJaaHlsYlNCOFV0am5Pa1NxeDRuVlhHNjJwZw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "air_products-2026-12-04-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Air Products Announces CFO Changes - marketscreener.com",
+      "companies": [
+        "air_products"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVkh1bWxwY0hTbW5BcGt4cUlTV2JGOU9uYkpIaWd4a1lrVjVzLWFYTWwzNVlFOTZjcVFxb29yUVpfak9VU1VRNDNyNDRzcmtKMWFhRnM2M1U0MGIzdnBMOGRFVm5BNEZXbFJtUTlzM0I2M1kzZ2lzX25vZ0ZiYURpMlIweHpIRm1OSmU5QkNzUW8?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "air_products-2026-12-04-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Air Products Appoints Ben Hussa as Chief Financial Officer - citybiz",
+      "companies": [
+        "air_products"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRDVPS2hZRVh1ckQ4cUo1QTY0VXZMSHNIaVdaMjIwYmpDMVJHb2p3SmRzaFlLM0xwYzBuTmw3c25kYm9BT1o2X25aMTluY0RFMEtzNlMtWlZTZnNyZTdaLVExZjJPR2dzUjV3elk2MTZKOXM5aHY2R200MjA5ellBNUMxU2VrR18xNHJEbEZrTDM0R080YVM0b1pCMHY4Zw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "green_hydrogen_cost": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "electrolyzer_capacity": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "hydrogen_policy": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 14,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 14,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "air_products",
+        "count": 7
+      },
+      {
+        "id": "hyundai",
+        "count": 3
+      },
+      {
+        "id": "air_liquide",
+        "count": 1
+      },
+      {
+        "id": "linde",
+        "count": 1
+      },
+      {
+        "id": "plug_power",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "green_hydrogen_cost",
+        "count": 3
+      },
+      {
+        "id": "electrolyzer_capacity",
+        "count": 1
+      },
+      {
+        "id": "hydrogen_policy",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 347,
+    "dup_title": 93,
+    "too_old": 93,
+    "gate1_blocked": 87,
+    "gate2_blocked": 43,
+    "passed": 31,
+    "pass_rate": "12.2%",
+    "gate2_block_rate": "16.9%",
+    "gate2_samples": [
+      "Air Products Appoints Ben Hussa Chief Financial Officer - Air Products",
+      "Air Products (APD) Names Benjamin Hussa CFO Effective January 1 - TradingView",
+      "Air Products names Ben Hussa as CFO starting January 2027 - Investing.com",
+      "Air Products Names Ben Hussa CFO, Effective January 2027 - kalkine.com",
+      "Air Products CFO Melissa Schaeffer to Resign Dec. 31, Treasurer Ben Hussa Named Successor - MLQ.ai"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 14 則事件，焦點為Air Products、現代汽車、液化空氣相關動態：「Green Hydrogen Market Forecast to Grow from $7.6 Billion ...」。主要關注主題為綠氫成本、電解槽產能、氫能政策，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Green Hydrogen Market Forecast to Grow from $7.6 Billion (2026) to $62.8 Bill...（綠氫成本）",
+        "level": "yellow"
+      },
+      {
+        "text": "Air Products and Chemicals, Inc. Announces Chief Financial Officer Transition...",
+        "level": "green"
+      },
+      {
+        "text": "綠氫成本話題出現 3 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
