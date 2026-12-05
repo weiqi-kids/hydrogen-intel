@@ -1,0 +1,16 @@
+{
+  "total_raw": 352,
+  "dup_title": 108,
+  "no_date": 0,
+  "too_old": 96,
+  "gate1_fail": 85,
+  "gate2_fail": 46,
+  "passed": 17,
+  "gate2_samples": [
+    "Linde plc (LIN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Air Products Gets a New CFO - Treasury & Risk",
+    "Here's Why You Should Retain Air Products Stock in Your Portfolio - Yahoo Finance",
+    "Air Products and Chemicals stock hits 52-week high at $324.11 - Investing.com",
+    "Air Products Appoints Ben Hussa Chief Financial Officer - PR Newswire"
+  ]
+}

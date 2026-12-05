@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T16:40:47.962811Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hyundai-2026-12-05-001",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation - CleanTechnica",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNEJBeTZxMGZ5TzBIQ0FQQWZfZ3N5Z0N1UjFJVFJxOG55c0xIeVBZajh2YXNXUVI1Z083R2YySnA3UGM3dGFpVkc4MzNPRTdiQmNEejFYbnFfT1pWZ1ByUXozMFIxaS1rOTZyX25NXy1tTm11YS1EYjNDdFFjaXhTMmFMTERxclU4SURtUnlDMjgxZlBWemtwNUdlbE4zYXFRVnlYTnd5Zm9aeXN5M1hHMERkaTF5QVprbFgtd1dhVVB6aG8?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "toyota-2026-12-05-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Toyota expands PH automotive talent pipeline for global markets - InsiderPH",
+      "companies": [
+        "toyota"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOTEyZkRIeTdITEFkaUpYajJVZlg3X1BBNkd4cTN3MGM2bHV5YlotbmM5elhNRTV4ZUxVSzFEVjRzOXh3ejR1RkxOS3ltN012Z0p5OWlINWpXeVJnbFJVZ0pLczBTRHk4Q0xEZnFiWmNRVno0ZGtiLUdfRmFVdE5CQm9lS3YtQmM2V1NtWnlB?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-05-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Europe’s €28 Million Hydrogen Truck Trial Was Late, Underused, and Failed Its Commercial Test",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "fuel_cell_vehicle"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://cleantechnica.com/2026/12/05/h2haul-hydrogen-truck-trial-commercial-failure/"
+    },
+    {
+      "rank": 4,
+      "event_id": "hyundai-2026-12-05-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.25
+      },
+      "source_url": "https://cleantechnica.com/2026/12/04/hyundai-motor-completes-ulsan-ev-plant-leading-future-mobility-manufacturing-innovation/"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-05-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Chile to supply Japan with synthetic gasoline produced from green hydrogen",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "green_hydrogen_cost",
+        "electrolyzer_capacity"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.pv-magazine.com/2026/12/05/chile-to-supply-japan-with-synthetic-gasoline-produced-from-green-hydrogen/"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "fuel_cell_vehicle": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.5,
+      "sentiment_7d_avg": null
+    },
+    "green_hydrogen_cost": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "electrolyzer_capacity": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 5,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 1,
+      "negative": 3
+    },
+    "top_companies": [
+      {
+        "id": "hyundai",
+        "count": 2
+      },
+      {
+        "id": "toyota",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "fuel_cell_vehicle",
+        "count": 1
+      },
+      {
+        "id": "green_hydrogen_cost",
+        "count": 1
+      },
+      {
+        "id": "electrolyzer_capacity",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 352,
+    "dup_title": 108,
+    "too_old": 96,
+    "gate1_blocked": 85,
+    "gate2_blocked": 46,
+    "passed": 17,
+    "pass_rate": "7.0%",
+    "gate2_block_rate": "18.9%",
+    "gate2_samples": [
+      "Linde plc (LIN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "Air Products Gets a New CFO - Treasury & Risk",
+      "Here's Why You Should Retain Air Products Stock in Your Portfolio - Yahoo Finance",
+      "Air Products and Chemicals stock hits 52-week high at $324.11 - Investing.com",
+      "Air Products Appoints Ben Hussa Chief Financial Officer - PR Newswire"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 5 則事件，焦點為現代汽車、豐田相關動態：「Hyundai Motor Completes Ulsan EV Plant, Leading Future Mo...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing...",
+        "level": "green"
+      },
+      {
+        "text": "Toyota expands PH automotive talent pipeline for global markets - InsiderPH",
+        "level": "green"
+      },
+      {
+        "text": "綠氫成本話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

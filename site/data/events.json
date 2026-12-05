@@ -1,5 +1,96 @@
 [
   {
+    "id": "hyundai-2026-12-05-001",
+    "date": "2026-12-05",
+    "companies": [
+      "hyundai"
+    ],
+    "topics": [],
+    "impact": "negative",
+    "title": "Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation - CleanTechnica",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNEJBeTZxMGZ5TzBIQ0FQQWZfZ3N5Z0N1UjFJVFJxOG55c0xIeVBZajh2YXNXUVI1Z083R2YySnA3UGM3dGFpVkc4MzNPRTdiQmNEejFYbnFfT1pWZ1ByUXozMFIxaS1rOTZyX25NXy",
+    "sources": [
+      {
+        "name": "hyundai",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNEJBeTZxMGZ5TzBIQ0FQQWZfZ3N5Z0N1UjFJVFJxOG55c0xIeVBZajh2YXNXUVI1Z083R2YySnA3UGM3dGFpVkc4MzNPRTdiQmNEejFYbnFfT1pWZ1ByUXozMFIxaS1rOTZyX25NXy1tTm11YS1EYjNDdFFjaXhTMmFMTERxclU4SURtUnlDMjgxZlBWemtwNUdlbE4zYXFRVnlYTnd5Zm9aeXN5M1hHMERkaTF5QVprbFgtd1dhVVB6aG8?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "toyota-2026-12-05-002",
+    "date": "2026-12-05",
+    "companies": [
+      "toyota"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "Toyota expands PH automotive talent pipeline for global markets - InsiderPH",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQOTEyZkRIeTdITEFkaUpYajJVZlg3X1BBNkd4cTN3MGM2bHV5YlotbmM5elhNRTV4ZUxVSzFEVjRzOXh3ejR1RkxOS3ltN012Z0p5OWlINWpXeVJnbFJVZ0pLczBTRHk4Q0xEZnFiWm",
+    "sources": [
+      {
+        "name": "toyota",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOTEyZkRIeTdITEFkaUpYajJVZlg3X1BBNkd4cTN3MGM2bHV5YlotbmM5elhNRTV4ZUxVSzFEVjRzOXh3ejR1RkxOS3ltN012Z0p5OWlINWpXeVJnbFJVZ0pLczBTRHk4Q0xEZnFiWmNRVno0ZGtiLUdfRmFVdE5CQm9lS3YtQmM2V1NtWnlB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-003",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "fuel_cell_vehicle"
+    ],
+    "impact": "negative",
+    "title": "Europe’s €28 Million Hydrogen Truck Trial Was Late, Underused, and Failed Its Commercial Test",
+    "summary": "<p>Europe&#8217;s H2Haul project failed to demonstrate commercially viable hydrogen trucking. It had a €28.1 million budget, took 95 months instead of the planned 60, and reported barely one-fifth of ",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/05/h2haul-hydrogen-truck-trial-commercial-failure/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-2026-12-05-004",
+    "date": "2026-12-05",
+    "companies": [
+      "hyundai"
+    ],
+    "topics": [],
+    "impact": "negative",
+    "title": "Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation",
+    "summary": "<p>Hyundai Motor’s first new plant in Korea in 30 years signals a new era for Ulsan, with annual capacity of up to 200,000 electric vehicles The KRW 2.6 trillion facility will serve as a core manufact",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/04/hyundai-motor-completes-ulsan-ev-plant-leading-future-mobility-manufacturing-innovation/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-005",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "green_hydrogen_cost",
+      "electrolyzer_capacity"
+    ],
+    "impact": "neutral",
+    "title": "Chile to supply Japan with synthetic gasoline produced from green hydrogen",
+    "summary": "<p>HIF Chile and Idemitsu Kosan have signed an agreement to supply synthetic gasoline produced at the Haru Oni demonstration plant in Chile’s Magallanes region. The facility features a 1.2 MW electrol",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/05/chile-to-supply-japan-with-synthetic-gasoline-produced-from-green-hydrogen/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "air_products-2026-12-04-001",
     "date": "2026-12-04",
     "companies": [
@@ -253,6 +344,96 @@
       {
         "name": "pv_magazine",
         "url": "https://www.pv-magazine.com/2026/12/04/the-hydrogen-stream-hydrogenpro-files-for-bankruptcy/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "air_products-2026-12-04-015",
+    "date": "2026-12-04",
+    "companies": [
+      "air_products"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Air Products names Ben Hussa CFO - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNb1J4Ui1UZWFLUkdsZUdUWTA0QjRNcVlLdzJiS3dWLTNTSW5acVFmbFN0Z0gyUG15bzhEM1hWdm1HaHhIQXlQMV9ORmZjRXZkLWJVY2wtVGJNSVphWnM1am1WeXpWVkNkWF9hUTJNc0",
+    "sources": [
+      {
+        "name": "air_products",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb1J4Ui1UZWFLUkdsZUdUWTA0QjRNcVlLdzJiS3dWLTNTSW5acVFmbFN0Z0gyUG15bzhEM1hWdm1HaHhIQXlQMV9ORmZjRXZkLWJVY2wtVGJNSVphWnM1am1WeXpWVkNkWF9hUTJNc0d4QzdyMkhBWVdaY29XVTZBenRtU0ZPaC02bk9WNUp0Tms3SWY3YnE2TnNsYw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nel-2026-12-04-016",
+    "date": "2026-12-04",
+    "companies": [
+      "nel"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "NEL ASA (D7GA.HM) stock historical prices and data - Yahoo Finance Australia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xVDFEMU5FaXMwenNYU0NSVDJvWkllY0xhMEFHY1dSZ3V1WmNLeHRqc0VLaTRFT0M4cXNIUk5XVkdIZE84UnlESHFIckpJaTFDQkU1ZU80YzcydTFFOXQ3Tw?oc=5\" target=\"_blan",
+    "sources": [
+      {
+        "name": "nel",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xVDFEMU5FaXMwenNYU0NSVDJvWkllY0xhMEFHY1dSZ3V1WmNLeHRqc0VLaTRFT0M4cXNIUk5XVkdIZE84UnlESHFIckpJaTFDQkU1ZU80YzcydTFFOXQ3Tw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-2026-12-04-017",
+    "date": "2026-12-04",
+    "companies": [
+      "hyundai"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Hyundai Motor Opens First Domestic Car Plant in 30 Years - 조선일보",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSkVQTWo0MlV2U0V0bmo4U29tbDNVa3pYckg2VDdYVzQyQXVJTjVKczVfOHNjS0EzUm1OcDd2M21WNklIcmFvNC1RTFFIY0swRlVxY2QwSkhxTVkzWTFkSkpHWW5nQUFtU2R5ZW85dm",
+    "sources": [
+      {
+        "name": "hyundai",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSkVQTWo0MlV2U0V0bmo4U29tbDNVa3pYckg2VDdYVzQyQXVJTjVKczVfOHNjS0EzUm1OcDd2M21WNklIcmFvNC1RTFFIY0swRlVxY2QwSkhxTVkzWTFkSkpHWW5nQUFtU2R5ZW85dmxISHNhSzlTV0R5VllLODkwRVdrbEpDS0pa?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-018",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "green_hydrogen_cost"
+    ],
+    "impact": "neutral",
+    "title": "Study: Green Hydrogen Switch Could Cost Spanish Ceramic Plants Up to €560,000 Each",
+    "summary": "",
+    "sources": [
+      {
+        "name": "fuelcellsworks",
+        "url": "https://fuelcellsworks.com/2026/12/04/h2/study-green-hydrogen-switch-could-cost-spanish-ceramic-plants-up-to-560-000-each",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-019",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "green_hydrogen_cost"
+    ],
+    "impact": "neutral",
+    "title": "Chile’s INACH Seeks Final Permits for US$1.2m Antarctic Green Hydrogen Pilot",
+    "summary": "",
+    "sources": [
+      {
+        "name": "fuelcellsworks",
+        "url": "https://fuelcellsworks.com/2026/12/04/h2/chile-s-inach-seeks-final-permits-for-us-1-2m-antarctic-green-hydrogen-pilot",
         "type": "rss"
       }
     ]
@@ -730,6 +911,78 @@
     ]
   },
   {
+    "id": "air_products-2026-12-03-027",
+    "date": "2026-12-03",
+    "companies": [
+      "air_products"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Air Products and Chemicals or Chevron: The One Dividend Stock I’d Hold for the Next 20 Years - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNV2xsejlBcDVwRmlXQWVOc2xYazhpTFVBekRpaDd1NWJGemVLS2QyZFNta0M4dVZaRjU1Rk9NRmlaZEFqblhCRDVldW80cUxSV1dTSDZEd0RmWl9iTzZobnFITXVtaG5IdENHLW5Pa3",
+    "sources": [
+      {
+        "name": "air_products",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV2xsejlBcDVwRmlXQWVOc2xYazhpTFVBekRpaDd1NWJGemVLS2QyZFNta0M4dVZaRjU1Rk9NRmlaZEFqblhCRDVldW80cUxSV1dTSDZEd0RmWl9iTzZobnFITXVtaG5IdENHLW5Pa3ROangwRktzNmFyN3Rmd1ZwdlhUbG5oMWZjQ08xYTEzQ3FZVmdjazVoSHFYRHJhYnps?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-2026-12-03-028",
+    "date": "2026-12-03",
+    "companies": [
+      "hyundai"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Kia named ‘Manufacturer of the Year’ as PV5 leads triple win at inaugural UK Van of the Year Awards - Hyundai Motor Group",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTHlQY2xTSDFBYUJpa2hjZ3pLbkluOVU4d0pob0c3RnZlYmhZeXhpTE5NcUJvSU8wZ1h5aWZnTFQ0YXhzSWFISm5TNTlhRTdiSlpKNXZzeWVPazFFdXZjdU9rXzd4ZGFXeFg2dVBONU",
+    "sources": [
+      {
+        "name": "hyundai",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTHlQY2xTSDFBYUJpa2hjZ3pLbkluOVU4d0pob0c3RnZlYmhZeXhpTE5NcUJvSU8wZ1h5aWZnTFQ0YXhzSWFISm5TNTlhRTdiSlpKNXZzeWVPazFFdXZjdU9rXzd4ZGFXeFg2dVBONUVHejlscERIMlVQQXAwN1l0TlhfaGt4aHNQWkVNVHRQS3VUd01BY2liUUk1MjMwMkpDeEp1Z2xYdGhXem84WnZqckZlUXJfem1RMHVxNk5LSXVWcGJMNms3bFJLTXl3eU1hQUNsODVB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-2026-12-03-029",
+    "date": "2026-12-03",
+    "companies": [
+      "hyundai"
+    ],
+    "topics": [],
+    "impact": "negative",
+    "title": "Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation - StreetInsider",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZE9mcmtwM0I1dWlXVmtkNmhIRTVtRldPYnNjNVluRDdpWEk0dTV4SVkxY0dvaldSeXd1NWx1XzVKU0ZlUEU1VGh2enBFNHZxanQ1ck9oQnVPWVppd3k1RzJ5MDhwZDJoRUJKS3JYdD",
+    "sources": [
+      {
+        "name": "hyundai",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZE9mcmtwM0I1dWlXVmtkNmhIRTVtRldPYnNjNVluRDdpWEk0dTV4SVkxY0dvaldSeXd1NWx1XzVKU0ZlUEU1VGh2enBFNHZxanQ1ck9oQnVPWVppd3k1RzJ5MDhwZDJoRUJKS3JYdDRJWVNKek1wRXY2MkhmR21JSnlBeU5IZVR2YlR6aUY1WjhRT3hqQXBLYnJOdFNqbUhPYk93b1NLS1REZ3JyOXNxU2xPeDJ2dkY5X1FlanNpVktITFpYZm9ZMVlLdzFrVGF5cFpOR3A0d090ZGwydkE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "toyota-2026-12-03-030",
+    "date": "2026-12-03",
+    "companies": [
+      "toyota"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Wall Street Analysts Think Toyota Motor (TM) Is a Good Investment: Is It? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQbEQwdU5jNkZvbHhmTjJob2U2Zk9xMHhlc1NaS2RxY0ZDU3RwdjFEZkQzNEcwNUkwSldGeXQybHpwQzVSdDNla2FjZ2lSa18xVl95SGxVS0dESFVIbGY2bURrNzNJZU9uUVhUcTlFZD",
+    "sources": [
+      {
+        "name": "toyota",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbEQwdU5jNkZvbHhmTjJob2U2Zk9xMHhlc1NaS2RxY0ZDU3RwdjFEZkQzNEcwNUkwSldGeXQybHpwQzVSdDNla2FjZ2lSa18xVl95SGxVS0dESFVIbGY2bURrNzNJZU9uUVhUcTlFZDZsQWpvbTY4REZaUzhzZDQtajA2MG1lV25lcWhZV0VrZXRlak40NW12RjJ2WHMwUzg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "hyundai-2026-12-02-001",
     "date": "2026-12-02",
     "companies": [
@@ -1113,6 +1366,43 @@
     ]
   },
   {
+    "id": "hyundai-2026-12-02-022",
+    "date": "2026-12-02",
+    "companies": [
+      "hyundai"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Hyundai Motor Group's Motional Launches Fully Driverless Uber Robotaxi Service in Las Vegas - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5qWG1IRGx4aG8zb2YtUXg4UU1wbnowYVBSaUU1TE4wcHlLZEhmVFhYYTZLUG1nZm5JODlPUldsWG9zR1gxOTdKNEdUaVM1b0NPcVFrNDNvT090c0ZsWTZnRU12bFBUVFlhdWFYMXd4dk",
+    "sources": [
+      {
+        "name": "hyundai",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qWG1IRGx4aG8zb2YtUXg4UU1wbnowYVBSaUU1TE4wcHlLZEhmVFhYYTZLUG1nZm5JODlPUldsWG9zR1gxOTdKNEdUaVM1b0NPcVFrNDNvT090c0ZsWTZnRU12bFBUVFlhdWFYMXd4dko3WmdnM0E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "toyota-2026-12-02-023",
+    "date": "2026-12-02",
+    "companies": [
+      "toyota",
+      "hyundai"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Market downshifts in Nov.: Honda, Kia, Subaru edge up; Toyota, Ford, Hyundai, Mazda slide - Automotive News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1CU191a25WblVpM1JvejVwdVZySTRnRXpmSVFKSFY3Snk1eHlkVzBEWjFhZWVaWWNrS1ZsWXA5bnBvNWl6WEhRdnVZenZPdzk1MFdJakU1aTFMdW9lcFdHMm5UcEVNWG9VRmJPMHFvbD",
+    "sources": [
+      {
+        "name": "toyota",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CU191a25WblVpM1JvejVwdVZySTRnRXpmSVFKSFY3Snk1eHlkVzBEWjFhZWVaWWNrS1ZsWXA5bnBvNWl6WEhRdnVZenZPdzk1MFdJakU1aTFMdW9lcFdHMm5UcEVNWG9VRmJPMHFvbDUxdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "air_products-2026-12-01-001",
     "date": "2026-12-01",
     "companies": [
@@ -1364,6 +1654,24 @@
       {
         "name": "fuelcellsworks",
         "url": "https://fuelcellsworks.com/2026/12/01/clean-energy/new-zealand-hydrogen-truck-passes-5-000km-testing-milestone-at-48-tonne-gross-combined-mass",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "air_products-2026-12-01-015",
+    "date": "2026-12-01",
+    "companies": [
+      "air_products"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Air Products Rocket Oxygen: Up to 4,000 Tons a Launch - shattered.io",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPOFdsQjVvSklXbXZoX1hHSWdfSmdfTzFKd2FqblZIcG1hTjZjekZBTGNoLTk5UXp6LV91d2dTUTZSSU1URlljOW5rR3B5eURjUDhxLUlGY3pHLXdWREEwVDlBQ01JZG16U0M4aGk1Rn",
+    "sources": [
+      {
+        "name": "air_products",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOFdsQjVvSklXbXZoX1hHSWdfSmdfTzFKd2FqblZIcG1hTjZjekZBTGNoLTk5UXp6LV91d2dTUTZSSU1URlljOW5rR3B5eURjUDhxLUlGY3pHLXdWREEwVDlBQ01JZG16U0M4aGk1Rnd1em84ZXoyZnlCM1hiaUY3Njd1WXZwQ1pqc0hsYnFR?oc=5",
         "type": "rss"
       }
     ]
