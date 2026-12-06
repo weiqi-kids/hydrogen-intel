@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T16:41:18.563887Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hyundai-2026-12-06-004",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Hyundai Motor's Santa Fe Hybrid Sets Annual Sales Record in U.S. with 63,801 Units Through November - BigGo Finance",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kZXZ0ZFhEanJUSzVwSm1iNGpCV2lmeXJDT0tLZjVIRzQ0NEF6YkMtX25nczMyQm1VVEVld09CV0F4bGNJTnlsZUNLMDdQd2NOU3o1WmFpdGxuUG9ZMWNyNk4wVmNWbzZRd1pwYlBLUGV1eU9ycVE?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "toyota-2026-12-06-005",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Toyota's RAV4 Shortage Will End in 2027 With Record Production Planned - autoevolution",
+      "companies": [
+        "toyota"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSjhVTFJMMloyOVJiRGJ5LVUzcURoMldvRDZXS3RxdGgzSlNyZEswdUVxVklpeW9za3dlVmVZckpzT1IwMjlSVXdlR3ZKWURNR01PMkhraHJRc1ByR0NLNkRBUGJCTWY3VmwwZWFrYk9pVmM1eFJkaFdsQkhTVm9LQ1ljNjI4UTZDcU04aXhwYzVudmh4WDBkMWphaXJQeWNzYzNlT2Q1dFJveWJLU3NxOGhaLTVndGRD?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "air_products-2026-12-06-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Air Products and Chemicals Sees 2027 Earnings Growth Slow Despite Strong Core Business - Yahoo Finance",
+      "companies": [
+        "air_products"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaWxPeE5ZWVI4RHRrSEtGWnR0a0xhUXMwclZiTVNsZHdubkJCa2pLMFM4RzZHVkNEaGlmXzBERHFRUGVoOGU1YVVLdjRISl9TNml2elRwR05tLW1ZUkZLUFZHZ1VrUHIyWlpsbTRldjRRMnVTalE4Qk5GaHFKMHpocTI4dUZNYzN0U2NYWDFNVzJ5aHM4bGNCOFlkV3NyZw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "air_products-2026-12-06-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Air Products (APD) Stock Trades Below Fair Value On Cash Flow - Yahoo Finance",
+      "companies": [
+        "air_products"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ1RnNGh2VkJVOTl0NjRaUEhDekx0VzVqajM5RUdfNEdWUzh0X0d4X2dXSk1KMzR2SHl4U0l5d3o3Sm15d3VMdU5sZmNhbzM0Mm1yV2ZoeF9UbkF5OG9URGY4bWZzRFM5Z0IzTHQ0VXlWOTdsMDUzSHF6YU9SNFNBM0RWNThGZ2g0M3lXZjZBVmZaWFhlVXk4bXZ3?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "itm_power-2026-12-06-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "ITM Power (AIM:ITM) Stock May Trade At A Premium Despite Hydrogen Deal - Simply Wall St",
+      "companies": [
+        "itm_power"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa0tHRm1HN2c4UDh4N2FTQUVMNEdnU1FmRTVBNTFWN29xVmNKZ2VmT213TGlYQUw5Y3VLb1VWT2pZcUI4THZhOFptY0YzSU4yQm1jTGs2ZzBWZTNmdGlUWnNSM2dxNC1RSW5MNG5oSExQcURlTDY5MlVZRHEzTVVOZTFLU3VRUmQ4b0JpT1RveUV5aE1ZTnRSbklaZHVEY19TWHdvd3R2OThvYTFKV2Z1aHkwLUduUTlFOWdleXNGN2ZxS05GZWNneERqcWN6dWhxdHfSAdcBQVVfeXFMUEJmVHFRSXI1RWU0a3BFVkgzR3Jjc2lDcS1QOEtkN0lKdlZjQWlfUGxQQ3BaNWF0d1ZseVZFT2xINzlrVVNjS1ZQY1E2R1RwVDJMTW5NU2pndUJTUGJvM0cwWk9qLTIzUWtYRUdxaHltWGVYRzQ5Ymx0aUhabUltaF9RTGdMTDdXRUtJTFJXTFRJQXlLTjNZSEZUVmprSk9BNHo3eEp6UVpERGJ5WGJJaHNGOGZwal9DRWstdXFiRzFTWEd6TV8yZTM5TjdXdm5OU0hYUjkzSzA?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "fuel_cell_vehicle": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 6,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 4,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "air_products",
+        "count": 2
+      },
+      {
+        "id": "itm_power",
+        "count": 1
+      },
+      {
+        "id": "hyundai",
+        "count": 1
+      },
+      {
+        "id": "toyota",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "fuel_cell_vehicle",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 352,
+    "dup_title": 119,
+    "too_old": 98,
+    "gate1_blocked": 85,
+    "gate2_blocked": 38,
+    "passed": 12,
+    "pass_rate": "5.2%",
+    "gate2_block_rate": "16.3%",
+    "gate2_samples": [
+      "Linde plc (LIN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "Air Products and Chemicals (APD) Names A New CFO, Is The Stock Cheap Or Pricey? - Yahoo Finance",
+      "Air Products and Chemicals stock hits 52-week high at $324.11 - Investing.com",
+      "Air Products names insider Ben Hussa as CFO - marketscreener.com",
+      "Here's Why You Should Retain Air Products Stock in Your Portfolio - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 6 則事件，焦點為Air Products、ITM Power、現代汽車相關動態：「Hyundai Motor's Santa Fe Hybrid Sets Annual Sales Record ...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Hyundai Motor's Santa Fe Hybrid Sets Annual Sales Record in U.S. with 63,801 ...",
+        "level": "green"
+      },
+      {
+        "text": "Toyota's RAV4 Shortage Will End in 2027 With Record Production Planned - auto...",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
