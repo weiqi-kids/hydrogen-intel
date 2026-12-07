@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T21:08:09.184503Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "air_products-2026-12-07-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Air Products CFO sells $762,919 in company stock - Investing.com",
+      "companies": [
+        "air_products"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV2NaTE11ZEpxcGRFUXg1dDdRU2tibUdCTUdWTWxlSXF0clJfTFF0RjVDZWJjYUZDNVZMRWY1cnM1TG9LY2FzM0xXa2tEN1BFSWdRVkVqbUdnc0FvM1g4QmJvMzBmUlNjRm5qOV96bG1XX1BDaHlpRV9Icjg5ZmlWY3FFTXUzSlVZTGVkazAzY0N4WWZPRElIT2pndjgwNXlaV2hVN0l2WDM2TFY4ZVgtRw?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "air_products-2026-12-07-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Air Products Executive Vice President and CFO Sold Shares Worth Over $762K - TradingView",
+      "companies": [
+        "air_products"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZkxMMDk3VFRoZW8yS3RyZUhPRF85a3JiVlZRVlYxRDN0RUh4cmx1a3YwYXlFdHpjSlA5cVJLQnVrZzRJbHB4UGx4M2dDWTVwdXlyZkN6ZWtmU3dkaHp3SjRvZ2xjVG93RTlIeksxcUVITHZsaU1SeWFCZ01NSE54UENYUERvcGdrSVRHRTRuSkhhWHc4V2F6X19oSzJqRzlpcnJGbmkxclV2bFZwWkZPbEFkRmZVLUQ1NnNURE1ZS1ZsTEhobkJqV1IzVUZGSkFT?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "siemens_energy-2026-12-07-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Siemens Energy Books EUR1.4 Billion Power Transformers, Reactors Order from Saudi Energy - marketscreener.com",
+      "companies": [
+        "siemens_energy"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPX1I5TFRoSTlsLVIydFNyV2ZRNHVPY3NtX3d1OTF6SVByMEtuR0dINzFFcWRiX05haGtqNml1M1dCQ2JrTnVrUWgtX3pGUmd4dEplX2tzNTV2TTByWTZqSThXam9hSEN2b25kWWlpRGNvaEg2UFBsVEx3LW53aUNJMEpvYjlBUzM4X0h0X043b1J6YllhOTNQamR0eXQ2RkNxcUJ2NjBnOGY3b0k4TWJFUVRhdWlrdklMNVg2Nk9HWTRjUDd1SUZ5dDA0VzhITlRaZzZIUFhUZw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "siemens_energy-2026-12-07-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Siemens Energy strengthens Saudi Arabia’s grid with €1.4bln agreement and local production - Zawya",
+      "companies": [
+        "siemens_energy"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVDRkMVE3T3dvbmx5dWNhWlhLZ0pDMkMzdFJWeTNNV2hmaXZXLVBCZDRMQzBXTkRFOWxrQnBDNl90eWhvSHFodnhBOXl2d1p4d1d5Wm0xTnhXUzhoMDNJU3dzeV9OYmJsOUIwaVlzckFhbEdwNEZMQjlJM09NLUNaVjZmX2ExSHN0aGtSamFEWVpzeER2a2llU3hyYldZTndKSnM3bXljY3A2MjNkTnhqMGVfWnhQOVg0OTRVd09yeFBYd1VIMFdLLTQxOTdPN0xx?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "siemens_energy-2026-12-07-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Manish Chandra Gupta Named Head of Talent Acquisition at Siemens Energy India - https://hrtoday.in/",
+      "companies": [
+        "siemens_energy"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZld6dkd3Q2lFdWhqTy1vbjViSXE5NVlFbWdnSGlGOGd0cmRFRkVGTGxyNzFNSjcxcVdXLVVIT1JienZUWkdrbkFQN2o2eTlOcUJQVVgtZDFiRE42X1lBRG5VbmdYVTR4TFhCTHd0M2tSVGNCczJMRWJkNUFudnFHRE5BbnNFUGlzVVBBZUszREpLRGREZFlDZFZnSDF0Zw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "green_hydrogen_cost": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.12,
+      "sentiment_7d_avg": null
+    },
+    "electrolyzer_capacity": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 18,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 17,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "siemens_energy",
+        "count": 3
+      },
+      {
+        "id": "hyundai",
+        "count": 3
+      },
+      {
+        "id": "toyota",
+        "count": 3
+      },
+      {
+        "id": "air_products",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "green_hydrogen_cost",
+        "count": 4
+      },
+      {
+        "id": "electrolyzer_capacity",
+        "count": 3
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 352,
+    "dup_title": 105,
+    "too_old": 96,
+    "gate1_blocked": 87,
+    "gate2_blocked": 39,
+    "passed": 25,
+    "pass_rate": "10.1%",
+    "gate2_block_rate": "15.8%",
+    "gate2_samples": [
+      "Linde plc (LIN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "Air Products and Chemicals: Overvalued And Fundamentally Flawed (NYSE:APD) - Seeking Alpha",
+      "Air Products & Chemicals Insider Sold Shares Worth $762,920, According to a Recent SEC Filing - www.",
+      "Is Air Products and Chemicals Stock Outperforming the Nasdaq? - Barchart.com",
+      "Air Products and Chemicals (APD) Names A New CFO, Is The Stock Cheap Or Pricey? - Yahoo Finance"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 18 則事件，焦點為西門子能源、現代汽車、豐田相關動態：「Air Products CFO sells $762,919 in company stock - Invest...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Air Products CFO sells $762,919 in company stock - Investing.com",
+        "level": "green"
+      },
+      {
+        "text": "Air Products Executive Vice President and CFO Sold Shares Worth Over $762K - ...",
+        "level": "green"
+      },
+      {
+        "text": "綠氫成本話題出現 4 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

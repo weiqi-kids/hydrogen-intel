@@ -1,0 +1,16 @@
+{
+  "total_raw": 352,
+  "dup_title": 105,
+  "no_date": 0,
+  "too_old": 96,
+  "gate1_fail": 87,
+  "gate2_fail": 39,
+  "passed": 25,
+  "gate2_samples": [
+    "Linde plc (LIN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Air Products and Chemicals: Overvalued And Fundamentally Flawed (NYSE:APD) - Seeking Alpha",
+    "Air Products & Chemicals Insider Sold Shares Worth $762,920, According to a Recent SEC Filing - www.",
+    "Is Air Products and Chemicals Stock Outperforming the Nasdaq? - Barchart.com",
+    "Air Products and Chemicals (APD) Names A New CFO, Is The Stock Cheap Or Pricey? - Yahoo Finance"
+  ]
+}
