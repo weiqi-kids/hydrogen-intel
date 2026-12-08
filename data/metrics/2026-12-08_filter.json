@@ -1,0 +1,16 @@
+{
+  "total_raw": 352,
+  "dup_title": 107,
+  "no_date": 0,
+  "too_old": 100,
+  "gate1_fail": 88,
+  "gate2_fail": 34,
+  "passed": 23,
+  "gate2_samples": [
+    "Air Products and Chemicals: Overvalued And Fundamentally Flawed (NYSE:APD) - Seeking Alpha",
+    "Air Products & Chemicals Insider Sold Shares Worth $762,920, According to a Recent SEC Filing - www.",
+    "Is Air Products and Chemicals Stock Outperforming the Nasdaq? - Barchart.com",
+    "Air Products and Chemicals (APD) Names A New CFO, Is The Stock Cheap Or Pricey? - Yahoo Finance",
+    "Air Products Appoints Ben Hussa Chief Financial Officer - Yahoo Finance"
+  ]
+}
