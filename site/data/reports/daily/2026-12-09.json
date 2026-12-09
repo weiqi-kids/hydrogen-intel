@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T22:52:55.481635Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hyundai-2026-12-09-007",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Hyundai Motor’s NEXO Sets Guinness World Record for Longest Distance by Hydrogen Fuel Cell Electric Vehicle - hyundai.com",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VdUUzcmxDQXBkNWZGR1lTRzVyNWszNXlsdElKTGdrRFNVdkhUblBqRjRtYWhPeXdUVTQwZGtJVE1LYkV1R0F6MlktajEwZDRINDA1MnllWnNoWGRnMlVyUFROY0pMUlZ4QkZfS09Zdks?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "hyundai-2026-12-09-010",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Hyundai NEXO Sets Hydrogen FCEV Distance Record: 912 Miles in Japan - The EV Report",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "fuel_cell_vehicle"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RSW9ETjMzRExGVDJHa3VHanRLM2EzUWtjZGpNU2NlamcwMWpnZ0FveFgyU3ltdzJNUEVPMmUwcTJ5TnhzazRVOTFQRHgyOHQxU1ByMVM0Mzd3a3dwcVlVUTAyWDhVYUNOZ1ZIcjFn?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "chart-2026-12-09-020",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Western OEMs Are Most Of China’s Overcapacity Problem",
+      "companies": [
+        "chart"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://cleantechnica.com/2026/12/08/western-oems-are-most-of-chinas-overcapacity-problem/"
+    },
+    {
+      "rank": 4,
+      "event_id": "air_products-2026-12-09-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Air Products names senior vice president and chief financial officer - Pennsylvania Business Report -",
+      "companies": [
+        "air_products"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWmNCbDd5LUNYQlgzQXdIN1pxVnRrRWhvYWlDTUNOZHkySVJzT3lQeVNvTlpvd3IzZXZXOVZSdFBra0x3YWVzWjBXLTFodHhOV3hJNHljVFRteHI2ODFvakZvS21YTXFRSVFOSmpxOTFYRmkyWGctek9ETUE2VUxpRGJNWUJPdnlKVHN3UkxpcTVsdGVvNVlpVzdJNVFCZFZKODJMVGpicDBtZw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "siemens_energy-2026-12-09-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Siemens Energy extends Executive Board mandates of Maria Ferraro, Tim Holt and Vinod Philip - omterra.com",
+      "companies": [
+        "siemens_energy"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaF81Qk9ZX1RSRnJ3aXpNT0VlYjBLeUt2RnA1aEJaOHhpWjVkWHp3NVdSSFVrOGkyVHhSM0k1S2FLRC01eG80c1VSQzNuNVpORVFndTVrT2wxbXlXSlJPTUxycVpJeGFiS3ZqTlByb0RYbWN5U080OVF2eE9uSlkwbl84YVp3dEZkNVNwa3VxVXNsbUV5c0d3U3dLY05JOGJPajdaN05wakViRTFOQi1BZzRCNzNFeVp2RkV2a2Y5SG0?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "fuel_cell_vehicle": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.5,
+      "sentiment_7d_avg": null
+    },
+    "green_hydrogen_cost": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "electrolyzer_capacity": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 20,
+    "sentiment_distribution": {
+      "positive": 4,
+      "neutral": 15,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "hyundai",
+        "count": 6
+      },
+      {
+        "id": "siemens_energy",
+        "count": 3
+      },
+      {
+        "id": "air_products",
+        "count": 1
+      },
+      {
+        "id": "nel",
+        "count": 1
+      },
+      {
+        "id": "chart",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "green_hydrogen_cost",
+        "count": 5
+      },
+      {
+        "id": "fuel_cell_vehicle",
+        "count": 2
+      },
+      {
+        "id": "electrolyzer_capacity",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 351,
+    "dup_title": 94,
+    "too_old": 104,
+    "gate1_blocked": 85,
+    "gate2_blocked": 41,
+    "passed": 27,
+    "pass_rate": "10.5%",
+    "gate2_block_rate": "16.0%",
+    "gate2_samples": [
+      "Air Products and Chemicals: Overvalued And Fundamentally Flawed (NYSE:APD) - Seeking Alpha",
+      "Air Products & Chemicals Inc. stock underperforms Tuesday when compared to competitors - MarketWatch",
+      "Is Air Products and Chemicals Stock Outperforming the Nasdaq? - Barchart.com",
+      "Air Products & Chemicals Insider Sold Shares Worth $762,920, According to a Recent SEC Filing - www.",
+      "Air Products and Chemicals (APD) Names A New CFO, Is The Stock Cheap Or Pricey? - Yahoo Finance"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 20 則事件，焦點為現代汽車、西門子能源、Air Products相關動態：「Hyundai Motor’s NEXO Sets Guinness World Record for Longe...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Hyundai Motor’s NEXO Sets Guinness World Record for Longest Distance by Hydro...",
+        "level": "green"
+      },
+      {
+        "text": "Hyundai NEXO Sets Hydrogen FCEV Distance Record: 912 Miles in Japan - The EV ...（燃料電池車）",
+        "level": "green"
+      },
+      {
+        "text": "綠氫成本話題出現 5 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

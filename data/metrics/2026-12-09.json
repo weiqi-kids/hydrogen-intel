@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-09",
+  "total_events": 20,
+  "by_company": {
+    "air_products": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "siemens_energy": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    },
+    "hyundai": {
+      "count": 6,
+      "sentiment_avg": 0.42
+    },
+    "nel": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "chart": {
+      "count": 1,
+      "sentiment_avg": -1.0
+    }
+  },
+  "by_topic": {
+    "fuel_cell_vehicle": {
+      "count": 2,
+      "sentiment_avg": 0.5
+    },
+    "green_hydrogen_cost": {
+      "count": 5,
+      "sentiment_avg": 0.0
+    },
+    "electrolyzer_capacity": {
+      "count": 2,
+      "sentiment_avg": 0.25
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}
