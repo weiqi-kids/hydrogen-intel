@@ -1,0 +1,16 @@
+{
+  "total_raw": 350,
+  "dup_title": 104,
+  "no_date": 0,
+  "too_old": 103,
+  "gate1_fail": 88,
+  "gate2_fail": 42,
+  "passed": 13,
+  "gate2_samples": [
+    "Linde plc (LIN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Air Products GC Received $2.99M In First Year On The Job - Law360",
+    "Is Air Products and Chemicals Stock Outperforming the Nasdaq? - Yahoo Finance",
+    "Form DEFA14A Air Products & Chemicals - StreetInsider",
+    "Air Products and Chemicals: Overvalued And Fundamentally Flawed (NYSE:APD) - Seeking Alpha"
+  ]
+}
