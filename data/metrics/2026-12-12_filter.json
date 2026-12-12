@@ -1,11 +1,11 @@
 {
-  "total_raw": 348,
-  "dup_title": 105,
+  "total_raw": 696,
+  "dup_title": 220,
   "no_date": 0,
-  "too_old": 94,
-  "gate1_fail": 88,
-  "gate2_fail": 41,
-  "passed": 20,
+  "too_old": 197,
+  "gate1_fail": 174,
+  "gate2_fail": 76,
+  "passed": 29,
   "gate2_samples": [
     "Linde plc (LIN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
     "Is Air Products and Chemicals Stock Outperforming the Nasdaq? - Yahoo Finance",
