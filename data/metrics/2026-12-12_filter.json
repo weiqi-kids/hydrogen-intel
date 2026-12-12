@@ -1,0 +1,16 @@
+{
+  "total_raw": 348,
+  "dup_title": 105,
+  "no_date": 0,
+  "too_old": 94,
+  "gate1_fail": 88,
+  "gate2_fail": 41,
+  "passed": 20,
+  "gate2_samples": [
+    "Linde plc (LIN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Is Air Products and Chemicals Stock Outperforming the Nasdaq? - Yahoo Finance",
+    "Air Products and Chemicals Inc. (APD) price today - WEEX",
+    "Air Products and Chemicals: Overvalued And Fundamentally Flawed (NYSE:APD) - Seeking Alpha",
+    "Air Products & Chemicals Inc. stock underperforms Tuesday when compared to competitors - MarketWatch"
+  ]
+}

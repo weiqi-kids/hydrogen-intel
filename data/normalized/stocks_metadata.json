@@ -1,74 +1,74 @@
 {
   "air_liquide": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-10",
-    "count": 6923,
+    "latest": "2026-12-11",
+    "count": 6924,
     "history_complete": true
   },
   "linde": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-10",
-    "count": 6776,
+    "latest": "2026-12-11",
+    "count": 6777,
     "history_complete": true
   },
   "air_products": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-10",
-    "count": 6776,
+    "latest": "2026-12-11",
+    "count": 6777,
     "history_complete": true
   },
   "nel": {
     "earliest": "2004-10-11",
-    "latest": "2026-12-10",
-    "count": 5587,
+    "latest": "2026-12-11",
+    "count": 5588,
     "history_complete": true
   },
   "itm_power": {
     "earliest": "2004-06-11",
-    "latest": "2026-12-10",
-    "count": 5699,
+    "latest": "2026-12-11",
+    "count": 5700,
     "history_complete": true
   },
   "siemens_energy": {
     "earliest": "2020-09-29",
-    "latest": "2026-12-10",
-    "count": 1581,
+    "latest": "2026-12-11",
+    "count": 1582,
     "history_complete": true
   },
   "thyssenkrupp_nucera": {
     "earliest": "2023-07-07",
-    "latest": "2026-12-10",
-    "count": 873,
+    "latest": "2026-12-11",
+    "count": 874,
     "history_complete": true
   },
   "plug_power": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-10",
-    "count": 6776,
+    "latest": "2026-12-11",
+    "count": 6777,
     "history_complete": true
   },
   "bloom_energy": {
     "earliest": "2018-07-25",
-    "latest": "2026-12-10",
-    "count": 2107,
+    "latest": "2026-12-11",
+    "count": 2108,
     "history_complete": true
   },
   "ballard": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-10",
-    "count": 6776,
+    "latest": "2026-12-11",
+    "count": 6777,
     "history_complete": true
   },
   "fuelcell": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-10",
-    "count": 6776,
+    "latest": "2026-12-11",
+    "count": 6777,
     "history_complete": true
   },
   "cummins": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-10",
-    "count": 6776,
+    "latest": "2026-12-11",
+    "count": 6777,
     "history_complete": true
   },
   "chart": {
