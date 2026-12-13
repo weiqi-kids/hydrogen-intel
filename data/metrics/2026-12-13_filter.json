@@ -1,0 +1,16 @@
+{
+  "total_raw": 349,
+  "dup_title": 118,
+  "no_date": 0,
+  "too_old": 99,
+  "gate1_fail": 88,
+  "gate2_fail": 36,
+  "passed": 8,
+  "gate2_samples": [
+    "Is Air Products and Chemicals Stock Outperforming the Nasdaq? - Yahoo Finance",
+    "What Air Products and Chemicals' CFO Change Means For Shareholders - Yahoo Finance",
+    "Air Products and Chemicals (APD) Names A New CFO, Is The Stock Cheap Or Pricey? - Yahoo Finance",
+    "NEL ASA (D7GA.HM) balance sheet - Yahoo Finance UK",
+    "ITM Power's sales hit a record this year. So why have its shares lost two-thirds since May? - Yahoo "
+  ]
+}
