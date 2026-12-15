@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T04:11:44.223898Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hyundai-2026-12-15-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Inside the California Proving Ground: Why Test Cars in the Desert? - Hyundai Motor Group",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTnN0d3dkSlFtVDlyTUl4T3lVUjZJVWpCTHlLNGFXSXBJb1QybVlqSlhmX3FKRHp0b29yY3FZcXNRbWJnellrZFY4LVBfMEEtdVplUk9IWndvV0Y1RHA5XzBWY0sxRFFVcC1McEo3MUFuOGFnWm1yTWJhLXg1S0RxOV8zVVdyVXAzbDBvc2lXRFVLb0Rad0RxYkI1LTJaWEs0NDdN?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "hyundai-2026-12-15-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hyundai Motor Group launches US$5.755 billion supplier transformation plan - digitimes",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVEliaXJSdXhNajF6TDFwTWJ3SnpJT0dTZDhLUTRfT2hKVjVYa0lvR2tmeFJaOTBzY3RIelUyMWxGZEhFSGN1QzVGN3RHUGE4ZS00T0JPYmRjMTBwVHBQQkdsY0hqYWhOaGNicG9WZEJPeTJIQjlqbEVFZmgwYXA4bVpxd3RNTjR0QjNsZG50TGdySVNNOWk1NFJfeHN6Zw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "hyundai-2026-12-15-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "[Exclusive] South Korea's Hyundai Motor Gives Executive Two-Month Suspension for Three-Hour Sexual Harassment of Subordinate - 매일경제",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tSFVVeWZrRTNmRGY0U0Ztem85N09vZFh3S1o3STBEM2k4QlcyemFuUWVfS3Ztb3lPQ1lTSXJWMF9iMmtRV05zemZnY2ZubmFTbWc?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "toyota-2026-12-15-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Toyota Motor North America names new supply chain chief - Investing.com",
+      "companies": [
+        "toyota"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaE9fUkF3UEZwOFYtSVA0SElBaUtwcGs0X28xUmxudkR6MEtBY2VNcEEwSF9lQmJ6M3ZHQU84cks5WEdzUkZnb0JqY2tZWW51YmIwdTlSVjBHVFphb1BnMFZHcnNCc01qRlNVZm4zbDl5dURheWZhQ3FYUnJ6eFlsSzBGZlFpV2M3XzlnTVppcTFxdWRzWjNpekFfSXdFQnFvT1ZRRmdoOERCYnlUOWlJYzFn?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 4,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 4,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "hyundai",
+        "count": 3
+      },
+      {
+        "id": "toyota",
+        "count": 1
+      }
+    ],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 350,
+    "dup_title": 107,
+    "too_old": 95,
+    "gate1_blocked": 95,
+    "gate2_blocked": 27,
+    "passed": 26,
+    "pass_rate": "10.7%",
+    "gate2_block_rate": "11.1%",
+    "gate2_samples": [
+      "Linde plc (LIN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "BMO Capital Adjusts Air Products and Chemicals Price Target to $376 From $362 - marketscreener.com",
+      "Air Products Approves FY2027 Pay for Incoming CFO Hussa - StockTitan",
+      "NEL ASA (D7GA.HM) balance sheet - Yahoo Finance UK",
+      "ITM Power (AIM:ITM) Stock Looks Richly Priced As Shares Fell 84% - Simply Wall St"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 4 則事件，焦點為現代汽車、豐田相關動態：「Inside the California Proving Ground: Why Test Cars in th...」。市場情緒中性，暫無明顯方向。",
+    "signals": [
+      {
+        "text": "Inside the California Proving Ground: Why Test Cars in the Desert? - Hyundai ...",
+        "level": "green"
+      },
+      {
+        "text": "Hyundai Motor Group launches US$5.755 billion supplier transformation plan - ...",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

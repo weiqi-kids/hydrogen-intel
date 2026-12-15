@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-15",
+  "date_range": {
+    "start": "2026-12-09",
+    "end": "2026-12-15"
+  },
+  "generated_at": "2026-12-15T04:11:44.333287Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "air_products-2026-12-11-001",
+      "date": "2026-12-11",
+      "title": "Hydrogen Generation Market to Reach USD 285.3 Billion by 2035 as Linde, Air Liquide, Air Products, Nel, ITM Power and Plug Power Shape Industry Growth - Yahoo Finance",
+      "importance_score": 0.7
+    },
+    {
+      "type": "sentiment_reversal",
+      "subject": "hyundai",
+      "subject_type": "company",
+      "this_week_sentiment": 0.29,
+      "last_week_sentiment": -0.13,
+      "delta": 0.42,
+      "rank": 2
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "fuel_cell_vehicle": {
+      "this_week": 2,
+      "last_week": 2,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.5
+    },
+    "green_hydrogen_cost": {
+      "this_week": 5,
+      "last_week": 15,
+      "week_over_week_change": "-67%",
+      "sentiment_this_week": 0.0
+    },
+    "electrolyzer_capacity": {
+      "this_week": 3,
+      "last_week": 8,
+      "week_over_week_change": "-62%",
+      "sentiment_this_week": 0.17
+    }
+  },
+  "company_7d_summary": {
+    "air_products": {
+      "event_count": 4,
+      "sentiment_avg": 0.0,
+      "rank": 2
+    },
+    "siemens_energy": {
+      "event_count": 4,
+      "sentiment_avg": -0.25,
+      "rank": 3
+    },
+    "hyundai": {
+      "event_count": 12,
+      "sentiment_avg": 0.29,
+      "rank": 1
+    },
+    "nel": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "chart": {
+      "event_count": 1,
+      "sentiment_avg": -1.0,
+      "rank": 6
+    },
+    "toyota": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "linde": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 96,
+        "last": 144,
+        "change_pct": -33.3
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-09",
+      "event_count": 23,
+      "sentiment_avg": 0.09
+    },
+    {
+      "date": "2026-12-10",
+      "event_count": 16,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-11",
+      "event_count": 19,
+      "sentiment_avg": 0.05
+    },
+    {
+      "date": "2026-12-12",
+      "event_count": 10,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-13",
+      "event_count": 6,
+      "sentiment_avg": 0.17
+    },
+    {
+      "date": "2026-12-14",
+      "event_count": 18,
+      "sentiment_avg": -0.03
+    },
+    {
+      "date": "2026-12-15",
+      "event_count": 4,
+      "sentiment_avg": 0.0
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-09 ~ 2026-12-15）共 96 則事件，重點為「Hydrogen Generation Market to Reach USD 285.3 B...」。事件量較上週減少，市場進入觀望階段。",
+    "watchlist": [
+      {
+        "company": "西門子能源",
+        "reason": "本週情緒偏負面（-0.2），共 4 則相關事件，需關注後續發展。"
+      },
+      {
+        "company": "查特工業",
+        "reason": "本週情緒偏負面（-1.0），共 1 則相關事件，需關注後續發展。"
+      },
+      {
+        "company": "Air Products",
+        "reason": "本週出現 4 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

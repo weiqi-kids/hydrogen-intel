@@ -1,0 +1,16 @@
+{
+  "total_raw": 350,
+  "dup_title": 107,
+  "no_date": 0,
+  "too_old": 95,
+  "gate1_fail": 95,
+  "gate2_fail": 27,
+  "passed": 26,
+  "gate2_samples": [
+    "Linde plc (LIN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "BMO Capital Adjusts Air Products and Chemicals Price Target to $376 From $362 - marketscreener.com",
+    "Air Products Approves FY2027 Pay for Incoming CFO Hussa - StockTitan",
+    "NEL ASA (D7GA.HM) balance sheet - Yahoo Finance UK",
+    "ITM Power (AIM:ITM) Stock Looks Richly Priced As Shares Fell 84% - Simply Wall St"
+  ]
+}
