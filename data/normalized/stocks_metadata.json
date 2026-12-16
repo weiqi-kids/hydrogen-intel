@@ -1,74 +1,74 @@
 {
   "air_liquide": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-14",
-    "count": 6925,
+    "latest": "2026-12-15",
+    "count": 6926,
     "history_complete": true
   },
   "linde": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-14",
-    "count": 6778,
+    "latest": "2026-12-15",
+    "count": 6779,
     "history_complete": true
   },
   "air_products": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-14",
-    "count": 6778,
+    "latest": "2026-12-15",
+    "count": 6779,
     "history_complete": true
   },
   "nel": {
     "earliest": "2004-10-11",
-    "latest": "2026-12-14",
-    "count": 5589,
+    "latest": "2026-12-15",
+    "count": 5590,
     "history_complete": true
   },
   "itm_power": {
     "earliest": "2004-06-11",
-    "latest": "2026-12-14",
-    "count": 5701,
+    "latest": "2026-12-15",
+    "count": 5702,
     "history_complete": true
   },
   "siemens_energy": {
     "earliest": "2020-09-29",
-    "latest": "2026-12-14",
-    "count": 1583,
+    "latest": "2026-12-15",
+    "count": 1584,
     "history_complete": true
   },
   "thyssenkrupp_nucera": {
     "earliest": "2023-07-07",
-    "latest": "2026-12-14",
-    "count": 875,
+    "latest": "2026-12-15",
+    "count": 876,
     "history_complete": true
   },
   "plug_power": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-14",
-    "count": 6778,
+    "latest": "2026-12-15",
+    "count": 6779,
     "history_complete": true
   },
   "bloom_energy": {
     "earliest": "2018-07-25",
-    "latest": "2026-12-14",
-    "count": 2109,
+    "latest": "2026-12-15",
+    "count": 2110,
     "history_complete": true
   },
   "ballard": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-14",
-    "count": 6778,
+    "latest": "2026-12-15",
+    "count": 6779,
     "history_complete": true
   },
   "fuelcell": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-14",
-    "count": 6778,
+    "latest": "2026-12-15",
+    "count": 6779,
     "history_complete": true
   },
   "cummins": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-14",
-    "count": 6778,
+    "latest": "2026-12-15",
+    "count": 6779,
     "history_complete": true
   },
   "chart": {
@@ -79,14 +79,14 @@
   },
   "hyundai": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-15",
-    "count": 6736,
+    "latest": "2026-12-16",
+    "count": 6737,
     "history_complete": true
   },
   "toyota": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-15",
-    "count": 6723,
+    "latest": "2026-12-16",
+    "count": 6724,
     "history_complete": true
   },
   "nikola": {

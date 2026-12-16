@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T03:18:01.024091Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "siemens_energy-2026-12-16-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Stock Picks Today: Siemens Energy, Lenskart, Emami, DMart, Bajaj Auto And More On Brokerages' Radar - NDTV Profit",
+      "companies": [
+        "siemens_energy"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNc1RXUmIyRmMxZFN2N0ZXc0gzSzZqeGluclVyOGlRNmcxeGMwak56Wmt6WElES0JYVnM3aVBzWDBOMXh3UllibTgwazFzQXRKNDlyUHFxaHIwNTRhQmVhUEU5bzdGNVBSRlVZT0NXNHlfeDhkdnNOT2dJOVFfZER4NXBLLVl3MkgwbVd0ZTFwQUE4U2ZZU3gyVnRRZHlRVUx5cG9KRFg0MUFOcXoyWGh6dk5CWmcxNW5sWUhGUlJWRl9WZTJCY3ZyZlZtZi1NMmZvUVNSZ1F3dlVoNTdCaWNBbjBhd1FKY1daNnE1ZmkyWGpBS1FfS25udV96RzBpYkNDQWp1UDJzdUtCZ3ZndFgwZlVxXzEzMXdzZmxNa0pQTdIBpwJBVV95cUxNNzVwaFdZRTBhSFdRVTdad0ViWW5NNDZlQ0FNVkI5UmM2Z01VTHpLNDlKUEEtU0tBaXNYUmVtZ2VXM1NsMVpuZkY5X0F6dWhKem1oMGZSZ0tzYUVUOVBILVJoUEU5MXZRTXQtSHNlY0ozOWYwSnFTc0x5VW5GelN1M0ZNNkxpaC1iSVJTOFp5ZmxielZiclV2SVVNNl82M1cyQnRhNGNkd2FKMjI3bmI3TUdDY3RQRVA5N3RlSHZwN1pkc3R5NV9Yc1BHcUFoWVZkRXVQRnc4WUl3a2pkdzRTUHYzQW94V3dLT1lBZE1sNFQtWmUxVEZNOU1tdEcxSkJIRkhPRVQxamJUb1FCa3hEXzU1Vy1Lam9ZYzlSalJjNVVqWDV0Vk9v?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "hyundai-2026-12-16-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hyundai Motor Unveils 'The New Santa Fe' in South Korea, With New-Generation Powertrain and Design - BigGo Finance",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwbFZhVjUtR2M3U2UzQzdZS1J6OGYtN1lIM2FrS1pQTnNRME14VUozbUVBbG9GZ2taWUE3RWNNd1ZoY0tWd3c5NEp5YnNiVDhrNlVUcXg1cW1odXcxUWR5NTZ0RlRjZTJxMC1ST1VGanV0WjFQSXc?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "hyundai-2026-12-16-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hyundai Motor unveils Santa Fe facelift... featuring world-first tailgate collision prevention system - 재경일보",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MZDVPN29CcHlSRFRhcDVOaFZDb3FWVFpubGpXVEtBSWY3LWFQVko2YXUtR3UycndLbkRSejY0RW1OR0lpSHhlaHpWNFpoc0p1d1ZZQkgtX2FWRUpjZkhVX2p3?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 3,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 3,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "hyundai",
+        "count": 2
+      },
+      {
+        "id": "siemens_energy",
+        "count": 1
+      }
+    ],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 349,
+    "dup_title": 100,
+    "too_old": 99,
+    "gate1_blocked": 96,
+    "gate2_blocked": 32,
+    "passed": 22,
+    "pass_rate": "8.8%",
+    "gate2_block_rate": "12.9%",
+    "gate2_samples": [
+      "Linde plc (LIN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "Air Products and Chemicals, Inc. Reports Compensatory Arrangements for Chief Financial Officer - Nas",
+      "Air Products & Chemicals Inc. stock underperforms Friday when compared to competitors - MarketWatch",
+      "BMO Capital Adjusts Air Products and Chemicals Price Target to $376 From $362 - marketscreener.com",
+      "Air Products Approves FY2027 Pay for Incoming CFO Hussa - StockTitan"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 3 則事件，焦點為現代汽車、西門子能源相關動態：「Stock Picks Today: Siemens Energy, Lenskart, Emami, DMart...」。市場情緒中性，暫無明顯方向。",
+    "signals": [
+      {
+        "text": "Stock Picks Today: Siemens Energy, Lenskart, Emami, DMart, Bajaj Auto And Mor...",
+        "level": "green"
+      },
+      {
+        "text": "Hyundai Motor Unveils 'The New Santa Fe' in South Korea, With New-Generation ...",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

@@ -1,0 +1,16 @@
+{
+  "total_raw": 349,
+  "dup_title": 100,
+  "no_date": 0,
+  "too_old": 99,
+  "gate1_fail": 96,
+  "gate2_fail": 32,
+  "passed": 22,
+  "gate2_samples": [
+    "Linde plc (LIN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Air Products and Chemicals, Inc. Reports Compensatory Arrangements for Chief Financial Officer - Nas",
+    "Air Products & Chemicals Inc. stock underperforms Friday when compared to competitors - MarketWatch",
+    "BMO Capital Adjusts Air Products and Chemicals Price Target to $376 From $362 - marketscreener.com",
+    "Air Products Approves FY2027 Pay for Incoming CFO Hussa - StockTitan"
+  ]
+}
