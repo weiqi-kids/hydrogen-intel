@@ -1,9 +1,97 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T03:18:01.024091Z",
+  "generated_at": "2026-12-16T18:30:48.737413Z",
   "top_events": [
     {
       "rank": 1,
+      "event_id": "thyssenkrupp_nucera-2026-12-16-009",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "thyssenkrupp nucera Q4/FY 2026 slides: pipeline grows, gH2 losses mount - Investing.com",
+      "companies": [
+        "thyssenkrupp_nucera"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSllyWjV0T2FwalE3ZEc3cWYyR1ZZd0JRVVVzN0pQLTF3R3c1S29sTDQ5SDBESWc2XzBLMDM2MHpYN2s2TDlLc1VSZU9nNkdPbm1pbnd3LVdSVXVsRHZ2emZHY1g1U1ZhSGZsS1VCdFNKTlpEV1VRRTU2TjRNOHFxdmlfSU96QkgtbzBKS1dCY0JPb19SeFJWblU1V0RMN2tnUEFVenljZmpwdXVrSXliN2Vrb1hURm1hVEU2N3JDcEE0VVk?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "thyssenkrupp_nucera-2026-12-16-010",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "thyssenkrupp nucera: Order intake grew, but hydrogen project costs drove a EUR 139m EBIT loss - TradingView",
+      "companies": [
+        "thyssenkrupp_nucera"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZzRCZFNBRGdxWmxjQ1Y3QU1sMm9SZTFFVEZxbk9KQURHVTlnc3ZCb001bUhTWTBUM1dvdmJ4clNCejhNbURJMzZFTzJmZWc1eGxYQW42UWRtY3dkQUFHdnhOWTVid3NUdHN4VzBGa00wLVdvdkhHd0Fva1ZhUDJLRWdnanJQMGFNbDA1MnFpVHd3bDBsX21FTUJsOG44RkFCUnBlY1hhbERwaElqRFVpMXZ4NFl4YzJRRnBuZmY4T0NTU3BVb2w2SmYwVmEtdWRRck9IS2JPcnlsUkg1azhUOThoNG9VNGE0RVBMLXR4bThJNUN5amFlTzQ3c2VDMjJrX1FNag?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "thyssenkrupp_nucera-2026-12-16-019",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "thyssenkrupp nucera: Order intake advanced, but gH₂ losses drove FY EBIT to -€139m - TradingView",
+      "companies": [
+        "thyssenkrupp_nucera"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdkIteEJScVhGSFF4NVhGRzNUUUdQeGx2ZGlkaEQ0alRONURCU3lQa08xTWN6UEIwT3NUX0dtS0Q3NDRhSHpPT1FQclA4NVFRN2FiZFkzVVdJbTVOWV9rcWVoOERUcDUxeHlCcVdXN0xXY1RuQ1pBVG9EOThWdmlGXzBQT1k4b21EYTM2eVlYUGhqbXFOb3diQlg3TDVORktUcEs3aXJGbWZ5SlAxX2xFemJwczc1bkRpNzJVNkVsYkg4Z0cxUERkVXFTSlBLZjVSak5kX254VEJmTF95V3MzVE1vZ3RVcG5MSS1nZmFFR2RzZw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-16-030",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Norway Stopped Funding Hydrogen Truck Stations. It Is Still Backing Hydrogen Ships.",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "fuel_cell_vehicle"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://cleantechnica.com/2026/12/16/norway-hydrogen-truck-stations-enova-ships/"
+    },
+    {
+      "rank": 5,
       "event_id": "siemens_energy-2026-12-16-001",
       "importance_score": 0.5,
       "importance_reasons": [],
@@ -21,79 +109,91 @@
         "score": 0.0
       },
       "source_url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNc1RXUmIyRmMxZFN2N0ZXc0gzSzZqeGluclVyOGlRNmcxeGMwak56Wmt6WElES0JYVnM3aVBzWDBOMXh3UllibTgwazFzQXRKNDlyUHFxaHIwNTRhQmVhUEU5bzdGNVBSRlVZT0NXNHlfeDhkdnNOT2dJOVFfZER4NXBLLVl3MkgwbVd0ZTFwQUE4U2ZZU3gyVnRRZHlRVUx5cG9KRFg0MUFOcXoyWGh6dk5CWmcxNW5sWUhGUlJWRl9WZTJCY3ZyZlZtZi1NMmZvUVNSZ1F3dlVoNTdCaWNBbjBhd1FKY1daNnE1ZmkyWGpBS1FfS25udV96RzBpYkNDQWp1UDJzdUtCZ3ZndFgwZlVxXzEzMXdzZmxNa0pQTdIBpwJBVV95cUxNNzVwaFdZRTBhSFdRVTdad0ViWW5NNDZlQ0FNVkI5UmM2Z01VTHpLNDlKUEEtU0tBaXNYUmVtZ2VXM1NsMVpuZkY5X0F6dWhKem1oMGZSZ0tzYUVUOVBILVJoUEU5MXZRTXQtSHNlY0ozOWYwSnFTc0x5VW5GelN1M0ZNNkxpaC1iSVJTOFp5ZmxielZiclV2SVVNNl82M1cyQnRhNGNkd2FKMjI3bmI3TUdDY3RQRVA5N3RlSHZwN1pkc3R5NV9Yc1BHcUFoWVZkRXVQRnc4WUl3a2pkdzRTUHYzQW94V3dLT1lBZE1sNFQtWmUxVEZNOU1tdEcxSkJIRkhPRVQxamJUb1FCa3hEXzU1Vy1Lam9ZYzlSalJjNVVqWDV0Vk9v?oc=5"
-    },
-    {
-      "rank": 2,
-      "event_id": "hyundai-2026-12-16-002",
-      "importance_score": 0.5,
-      "importance_reasons": [],
-      "title": "Hyundai Motor Unveils 'The New Santa Fe' in South Korea, With New-Generation Powertrain and Design - BigGo Finance",
-      "companies": [
-        "hyundai"
-      ],
-      "related": {
-        "customers": [],
-        "suppliers": []
-      },
-      "topics": [],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.0
-      },
-      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwbFZhVjUtR2M3U2UzQzdZS1J6OGYtN1lIM2FrS1pQTnNRME14VUozbUVBbG9GZ2taWUE3RWNNd1ZoY0tWd3c5NEp5YnNiVDhrNlVUcXg1cW1odXcxUWR5NTZ0RlRjZTJxMC1ST1VGanV0WjFQSXc?oc=5"
-    },
-    {
-      "rank": 3,
-      "event_id": "hyundai-2026-12-16-003",
-      "importance_score": 0.5,
-      "importance_reasons": [],
-      "title": "Hyundai Motor unveils Santa Fe facelift... featuring world-first tailgate collision prevention system - 재경일보",
-      "companies": [
-        "hyundai"
-      ],
-      "related": {
-        "customers": [],
-        "suppliers": []
-      },
-      "topics": [],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.0
-      },
-      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MZDVPN29CcHlSRFRhcDVOaFZDb3FWVFpubGpXVEtBSWY3LWFQVko2YXUtR3UycndLbkRSejY0RW1OR0lpSHhlaHpWNFpoc0p1d1ZZQkgtX2FWRUpjZkhVX2p3?oc=5"
     }
   ],
   "anomalies": [],
-  "topic_trends": {},
+  "topic_trends": {
+    "green_hydrogen_cost": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "electrolyzer_capacity": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "fuel_cell_vehicle": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -1.0,
+      "sentiment_7d_avg": null
+    }
+  },
   "supply_chain_activity": [],
   "stats": {
-    "total_events": 3,
+    "total_events": 31,
     "sentiment_distribution": {
-      "positive": 0,
-      "neutral": 3,
-      "negative": 0
+      "positive": 2,
+      "neutral": 23,
+      "negative": 6
     },
     "top_companies": [
       {
+        "id": "thyssenkrupp_nucera",
+        "count": 16
+      },
+      {
         "id": "hyundai",
-        "count": 2
+        "count": 8
+      },
+      {
+        "id": "toyota",
+        "count": 4
       },
       {
         "id": "siemens_energy",
         "count": 1
       }
     ],
-    "top_topics": []
+    "top_topics": [
+      {
+        "id": "green_hydrogen_cost",
+        "count": 3
+      },
+      {
+        "id": "electrolyzer_capacity",
+        "count": 1
+      },
+      {
+        "id": "fuel_cell_vehicle",
+        "count": 1
+      }
+    ]
   },
   "filter_audit": {
-    "total_raw": 349,
-    "dup_title": 100,
-    "too_old": 99,
-    "gate1_blocked": 96,
-    "gate2_blocked": 32,
-    "passed": 22,
-    "pass_rate": "8.8%",
-    "gate2_block_rate": "12.9%",
+    "total_raw": 699,
+    "dup_title": 205,
+    "too_old": 194,
+    "gate1_blocked": 188,
+    "gate2_blocked": 58,
+    "passed": 54,
+    "pass_rate": "10.9%",
+    "gate2_block_rate": "11.7%",
     "gate2_samples": [
       "Linde plc (LIN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
       "Air Products and Chemicals, Inc. Reports Compensatory Arrangements for Chief Financial Officer - Nas",
@@ -104,15 +204,19 @@
     "alert": false
   },
   "llm_analysis": {
-    "summary": "今日共 3 則事件，焦點為現代汽車、西門子能源相關動態：「Stock Picks Today: Siemens Energy, Lenskart, Emami, DMart...」。市場情緒中性，暫無明顯方向。",
+    "summary": "今日共 31 則事件，焦點為thyssenkrupp nucera、現代汽車、豐田相關動態：「thyssenkrupp nucera Q4/FY 2026 slides: pipeline grows, gH...」。整體情緒偏負面，需留意潛在風險。",
     "signals": [
       {
-        "text": "Stock Picks Today: Siemens Energy, Lenskart, Emami, DMart, Bajaj Auto And Mor...",
+        "text": "thyssenkrupp nucera Q4/FY 2026 slides: pipeline grows, gH2 losses mount - Inv...",
         "level": "green"
       },
       {
-        "text": "Hyundai Motor Unveils 'The New Santa Fe' in South Korea, With New-Generation ...",
+        "text": "thyssenkrupp nucera: Order intake grew, but hydrogen project costs drove a EU...",
         "level": "green"
+      },
+      {
+        "text": "綠氫成本話題出現 3 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
       }
     ]
   },

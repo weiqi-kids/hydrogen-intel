@@ -1,11 +1,11 @@
 {
-  "total_raw": 349,
-  "dup_title": 100,
+  "total_raw": 699,
+  "dup_title": 205,
   "no_date": 0,
-  "too_old": 99,
-  "gate1_fail": 96,
-  "gate2_fail": 32,
-  "passed": 22,
+  "too_old": 194,
+  "gate1_fail": 188,
+  "gate2_fail": 58,
+  "passed": 54,
   "gate2_samples": [
     "Linde plc (LIN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
     "Air Products and Chemicals, Inc. Reports Compensatory Arrangements for Chief Financial Officer - Nas",
