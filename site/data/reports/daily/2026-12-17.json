@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T14:44:06.624856Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "toyota-2026-12-17-015",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Toyota Could Knock GM Off the Top of the US Auto Sales Charts - Autoweek",
+      "companies": [
+        "toyota",
+        "chart"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNX2RsQmQ0Z3FDYVFNczNseDAzQmF3M0U4WlM2OE16ZUNTN2syZV8yNHZFSTNwX21nZVNwbF82ZjRmamVFaHVlbjVLTUVieDRvWmo5eW9lTDhBQ3k2alJZeHpDVDU5bTY0UTZ4cTNwU3FoZE9ocFlsdGdGUzRUQ2pwVw?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "thyssenkrupp_nucera-2026-12-17-007",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "thyssenkrupp nucera (THYKF) Posts €1.15 Loss per Share on 47.5% Revenue Drop - GuruFocus",
+      "companies": [
+        "thyssenkrupp_nucera"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbnZXR0lZSERZakctdWg3RGRMdXNsb0lCRlJDWGdnbFFXUEsySWI1N0xiaTBmT1hLMlFYQjFzTWFhV2Jpc2NCTHc2Q3dtdTlnR0haNzZFM1RlRUtvSkJHN3luUTJpMmxUeVB6QU84dEFyM2ZlckJoa19GTko3cm5UXzhzM0Z4MFVwTGNXMW94UTN0VjF0bHNSVVZMYzlVMlNKZGhZZjZYR1ZYeHNrQkE?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "air_products-2026-12-17-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Air Products and Chemicals Stock: 9 Straight Red Days, Down 13% - Trefis",
+      "companies": [
+        "air_products"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU2oxbHlMUzVra2V4TGhUdmpQRUxhNFZKdEZFYlZNYUVFdllaaUEyMXQ3ZjJuUlo3dGZNZHJQYTR5VzlDbUJhWC1jZEFLX09LUXJVekpnRXdaSkUtTzQ5OTJlODhhRjQ2cUg3Rk1OQVdrQTYtX3FZWXFsTzNDRW0tRHdPZEdOQzNvWEpFa2Y0X1VGbzJfVHJMYTl5Vlo4ODJiM0hrakpKaXR3SEVpaGtwNHk5bmpRcVRqSkdtWg?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "siemens_energy-2026-12-17-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "ASTA Energy Solutions AG Secures Long-Term Agreements With Siemens Energy And Voltran (WEG Group) - www.marketscreener.com",
+      "companies": [
+        "siemens_energy"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVElsczE5TFpLRnFReGlpbHBlTkxLcFF4T08xZ0pZZFRyNEc5YV9ZR21qUkc2TTFTMFlTel9VMlVZeGd5VjhkXzI0SkxabVBBeDdUZWNCUE9JV1h2bVAzckZXOGI4LXo4bTZidDdOeHZMMlUtT1ZfWWs2a0hxRm5admZ4UEZRSFp2R0VTRTBNM0Z1Z0ZCc3RRSUNFd25keDRaLUF6aXg3SEYwMUVRNE1SYWhJWEpDTzQ5R1hrZjFuLWdlX3Rfb2ZGWFRvN2t6VldEUjNFWjdmd3REODJtNmEtRUZR?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "siemens_energy-2026-12-17-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Could A Share Buyback Alter The Investment Case For Siemens Energy Shares? - Simply Wall St",
+      "companies": [
+        "siemens_energy"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaV8tQkFnRUFLZXpDMW1sU1dXSWVBNzRtdjVXNHQ3R01HWkhxcWtnblBiclRUdk1uV2h5WmVuQktYUUZ5ZnhFTmNuRFdIWGtRMmQyTkl1N2x6T3Q5U0xJcldPSXk5VnJUNmJnY200a2RJaFBURWgwSkRBWi1SNHp2MTRfaTMtdUVQSHJua3ByWlhkcmlFanMtZ3JxOXRhdlJJRVZ5UnljMnBGWmtQbmM3bDYyRFVCS0RUbjJXeGQyWWt1d0hGaWZmanpvUUJrdEhUazNQZC1oSdIB3AFBVV95cUxNUHVfcWZqMVZPWW1FZkxBQTZ4eDIxS2FrejBYNGRBbU5UTGtWTFlfQmY0M3ZiT1drbUR4LU1DcmlPOWRwNUpSNlowVTQ1aU1abE9YYXlaREdPWnAtTko1MVY2anE2cHJtQjVybG1TaU14THpJdDlIYm0zcnNIMVJiS19SNW83NEt3X29XRXZPTzIzbEJfRnY3TVQyejdZN1R0anZ4R2djUUpYdFhlYzBIdWlNZXh4NU8xOW1VckRaVFdmLXhfRE9DVHUySlI2blVWN2RSbGx5cy1zTVVZ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 16,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 13,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "hyundai",
+        "count": 6
+      },
+      {
+        "id": "thyssenkrupp_nucera",
+        "count": 5
+      },
+      {
+        "id": "siemens_energy",
+        "count": 2
+      },
+      {
+        "id": "toyota",
+        "count": 2
+      },
+      {
+        "id": "air_products",
+        "count": 1
+      }
+    ],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 351,
+    "dup_title": 98,
+    "too_old": 99,
+    "gate1_blocked": 87,
+    "gate2_blocked": 37,
+    "passed": 30,
+    "pass_rate": "11.9%",
+    "gate2_block_rate": "14.6%",
+    "gate2_samples": [
+      "Air Products and Chemicals, Inc. Reports Compensatory Arrangements for Chief Financial Officer - Nas",
+      "Air Products & Chemicals Inc. stock underperforms Friday when compared to competitors - MarketWatch",
+      "BMO Capital Adjusts Air Products and Chemicals Price Target to $376 From $362 - marketscreener.com",
+      "BMO Capital Adjusts Air Products and Chemicals Price Target to $376 From $362 - 富途牛牛",
+      "Air Products Approves FY2027 Pay for Incoming CFO Hussa - StockTitan"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 16 則事件，焦點為現代汽車、thyssenkrupp nucera、西門子能源相關動態：「Toyota Could Knock GM Off the Top of the US Auto Sales Ch...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Toyota Could Knock GM Off the Top of the US Auto Sales Charts - Autoweek",
+        "level": "red"
+      },
+      {
+        "text": "thyssenkrupp nucera (THYKF) Posts €1.15 Loss per Share on 47.5% Revenue Drop ...",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

@@ -1,0 +1,16 @@
+{
+  "total_raw": 351,
+  "dup_title": 98,
+  "no_date": 0,
+  "too_old": 99,
+  "gate1_fail": 87,
+  "gate2_fail": 37,
+  "passed": 30,
+  "gate2_samples": [
+    "Air Products and Chemicals, Inc. Reports Compensatory Arrangements for Chief Financial Officer - Nas",
+    "Air Products & Chemicals Inc. stock underperforms Friday when compared to competitors - MarketWatch",
+    "BMO Capital Adjusts Air Products and Chemicals Price Target to $376 From $362 - marketscreener.com",
+    "BMO Capital Adjusts Air Products and Chemicals Price Target to $376 From $362 - 富途牛牛",
+    "Air Products Approves FY2027 Pay for Incoming CFO Hussa - StockTitan"
+  ]
+}
