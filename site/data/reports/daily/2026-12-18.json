@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T14:29:56.021263Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "thyssenkrupp_nucera-2026-12-18-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Thyssenkrupp nucera loses €146m as hydrogen orders increase sevenfold - energynews.pro",
+      "companies": [
+        "thyssenkrupp_nucera"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcUVJQU5tZl9Yc3ozeUVxM1lZX3ZvRElMb01DSW1iVmtoczdMbGgzcklEa0J3RnNGVXpkWDljUFBtWjI2aW5TMjk1M3kwM0VVS1dxb21XVnNfUVJyaTN2MExqZEs4eHhuVklsc3lIbHJUVXNmWlNZaGtZUDlpU0ZsMnpZRjdGRkhIM3RYdmlIRUlvODBEMHpjeFR3?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "hyundai-2026-12-18-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hyundai Motor Group Raises Saemangeum AI Data Center Investment to 10 Trillion Won - THE ELEC, Korea Electronics Industry Media",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2cEJZS0xLaDFmQVozaWhkV0NWaTAzelNPNEZ2UTRhdG5tVElxbXA5MHJZR0JLb3NWQl81ZXlEQVdSYWNZOF9tMkV3NS12VlVPRWJpYnc1S1NRbHNsS1Q1OHRxZEhtMVE?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "hyundai-2026-12-18-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hyundai Motor Group Raises Saemangeum AI Data Center Project Cost to 10 Trillion Won - 스포츠조선",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVzZJSUR3ejd0dHdjZmlscUZzVWRsVzJZUTdyMDBSWG82d19CV1RXTGZOb1VkMl83QjV2VnUxSnYtWlI1QUx2aURJQzlrcFpiSkJ1Y0xVTXB6S014T3k0bVM5MHlwb1pndnpuRnVXbER4MUkyQ2I2VFNLcmEzNlVteA?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "hyundai-2026-12-18-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hyundai Motor Begins Contracts for 'The New Santa Fe' - 조선일보",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUmtVaGJra1ZXTk1GUHMzVTUtak1CNTJ0QkJwQnRNWExKd3g4d1BsRHdBbHhtWlpaUFMyS3Nkam5wSFpiYWhqaW5UcktqTWJWQ1JEVkI5LV8zamR1YUJkblZuOW1mMXJ4ekpkM1UxQmhkcE9mVXNvOEhjVUFVS3NOTlRhcXBzc3Rl?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "hyundai-2026-12-18-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hyundai Motor Group raises investment in Saemangeum AI data center to 10 tln won - The Korea Herald",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ROXp3QVUzOU4wY1kwOHZDWjNicHNmVzlSVkpfZk81N2EtYkxKakNxNV9RUUVNNWpXTHQwU1ZZdFYwT2tqaC1oQnFfMWRLbVdUanBHaWliMA?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "green_hydrogen_cost": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "electrolyzer_capacity": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 14,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 13,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "hyundai",
+        "count": 7
+      },
+      {
+        "id": "toyota",
+        "count": 4
+      },
+      {
+        "id": "thyssenkrupp_nucera",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "green_hydrogen_cost",
+        "count": 2
+      },
+      {
+        "id": "electrolyzer_capacity",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 351,
+    "dup_title": 100,
+    "too_old": 93,
+    "gate1_blocked": 93,
+    "gate2_blocked": 36,
+    "passed": 29,
+    "pass_rate": "11.6%",
+    "gate2_block_rate": "14.3%",
+    "gate2_samples": [
+      "Air Products and Chemicals, Inc. Reports Compensatory Arrangements for Chief Financial Officer - Nas",
+      "BMO Capital Adjusts Air Products and Chemicals Price Target to $376 From $362 - marketscreener.com",
+      "BMO Capital Adjusts Air Products and Chemicals Price Target to $376 From $362 - 富途牛牛",
+      "Air Products & Chemicals Inc. stock underperforms Tuesday when compared to competitors - MarketWatch",
+      "Air Products & Chemicals Inc. stock underperforms Friday when compared to competitors - MarketWatch"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 14 則事件，焦點為現代汽車、豐田、thyssenkrupp nucera相關動態：「Thyssenkrupp nucera loses €146m as hydrogen orders increa...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Thyssenkrupp nucera loses €146m as hydrogen orders increase sevenfold - energ...",
+        "level": "green"
+      },
+      {
+        "text": "Hyundai Motor Group Raises Saemangeum AI Data Center Investment to 10 Trillio...",
+        "level": "green"
+      },
+      {
+        "text": "綠氫成本話題出現 2 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
