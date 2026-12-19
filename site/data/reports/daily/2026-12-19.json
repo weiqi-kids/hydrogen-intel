@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T13:42:02.602036Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hyundai-2026-12-19-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hyundai Motor Group Signs Investment Agreements for Saemangeum AI Data Center & Solar Power Projects - CleanTechnica",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPT1BaUUdQSUxBQ1phaWE5bDhIaEd1ejNpZ3pRYm9iRjdZQTZfZGhqejVhTVZTVjlSS1JQTi1LU3cyNXYtUXBEVHh1cmNVQUlHOUpsYy16bnJkekhKc21xOU9IT0F0MEJwbGx5bUthWXhPaldvLTRGMTBzU2FZM0MxYmFjRVNwZ0N1VERselkwSEdMU1hrUFNPREFfWlM0SVJVVjR3bmhvRFJ6djQ1U3o0Sk41Vy1DTDVVdnFSeWc4SHM2VVpXenZjUl9yczJvdEhJa1E?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "hyundai-2026-12-19-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hyundai Motor Group Signs Investment Agreements for Saemangeum AI Data Center & Solar Power Projects",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://cleantechnica.com/2026/12/18/hyundai-motor-group-signs-investment-agreements-for-saemangeum-ai-data-center-solar-power-projects/"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 2,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "hyundai",
+        "count": 2
+      }
+    ],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 351,
+    "dup_title": 112,
+    "too_old": 102,
+    "gate1_blocked": 89,
+    "gate2_blocked": 36,
+    "passed": 12,
+    "pass_rate": "5.0%",
+    "gate2_block_rate": "15.1%",
+    "gate2_samples": [
+      "Air Products and Chemicals, Inc. Reports Compensatory Arrangements for Chief Financial Officer - Nas",
+      "Air Products & Chemicals Inc. stock rises Thursday, still underperforms market - MarketWatch",
+      "BMO Capital Adjusts Air Products and Chemicals Price Target to $376 From $362 - 富途牛牛",
+      "Air Products & Chemicals Inc. stock underperforms Tuesday when compared to competitors - MarketWatch",
+      "NEL ASA (D7G.DU) Analyst Insights, Price Targets & Recommendations - Yahoo Finance - Yahoo! Finance "
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 2 則事件，焦點為現代汽車相關動態：「Hyundai Motor Group Signs Investment Agreements for Saema...」。市場情緒中性，暫無明顯方向。",
+    "signals": [
+      {
+        "text": "Hyundai Motor Group Signs Investment Agreements for Saemangeum AI Data Center...",
+        "level": "green"
+      },
+      {
+        "text": "Hyundai Motor Group Signs Investment Agreements for Saemangeum AI Data Center...",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

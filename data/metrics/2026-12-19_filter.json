@@ -1,0 +1,16 @@
+{
+  "total_raw": 351,
+  "dup_title": 112,
+  "no_date": 0,
+  "too_old": 102,
+  "gate1_fail": 89,
+  "gate2_fail": 36,
+  "passed": 12,
+  "gate2_samples": [
+    "Air Products and Chemicals, Inc. Reports Compensatory Arrangements for Chief Financial Officer - Nas",
+    "Air Products & Chemicals Inc. stock rises Thursday, still underperforms market - MarketWatch",
+    "BMO Capital Adjusts Air Products and Chemicals Price Target to $376 From $362 - 富途牛牛",
+    "Air Products & Chemicals Inc. stock underperforms Tuesday when compared to competitors - MarketWatch",
+    "NEL ASA (D7G.DU) Analyst Insights, Price Targets & Recommendations - Yahoo Finance - Yahoo! Finance "
+  ]
+}
