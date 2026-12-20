@@ -1,0 +1,16 @@
+{
+  "total_raw": 351,
+  "dup_title": 118,
+  "no_date": 0,
+  "too_old": 104,
+  "gate1_fail": 87,
+  "gate2_fail": 32,
+  "passed": 10,
+  "gate2_samples": [
+    "Air Products and Chemicals, Inc. Reports Compensatory Arrangements for Chief Financial Officer - Nas",
+    "Air Products & Chemicals Inc. stock rises Thursday, still underperforms market - MarketWatch",
+    "Air Products & Chemicals Inc. stock underperforms Tuesday when compared to competitors - MarketWatch",
+    "NEL ASA (D7G.DU) Analyst Insights, Price Targets & Recommendations - Yahoo Finance - Yahoo! Finance ",
+    "NEL ASA (D7G.DU) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}

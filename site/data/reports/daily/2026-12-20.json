@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T13:54:47.735193Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hyundai-2026-12-20-003",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Hyundai Motor, Kia Sales Plunge 20% at Overseas Production Bases; BYD Overtakes Hyundai in Brazil - BigGo Finance",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ETkhLMzlRb1hhX09DNUFwaGhRMWd1a2NJTnR4MDk3NDR2S1lhRTY0OUd4X20yazJpZWlqblUwNnhUSzZIdDBETkoxRmJCVHFNYjdCd2dsaVFXM2tOTlI1emdLZzlyT2didXZRem5TNllfYVBfZkE?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "hyundai-2026-12-20-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hyundai, Kia feel China's squeeze abroad - The Korea Herald",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1bXppM2JjUTE2cVNSSTBQc3FZakUyUkFCN3lPZllQVE1aMjBQY28xbF82bzRBR0JZWmxBbklMVl9OVVBXSGRUYUczZDVyLWJVdnFObVFuUQ?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "hyundai-2026-12-20-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hyundai Motor Group to Donate Battery Research Equipment to Support Joint Research at IIT Bombay and IIT Madras - CleanTechnica",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWlgxczdpV2VWQVZuU2pwc2hJSXhYdlY3NzItTDZqNVE4U3N6UUEyd084U3lFQm1lT0dwWm10aFhEV1plVzhnTm5EX0lxRGpkX2dNYWtjVjFLRlhDQ1hGRzRXLTJ1SXJwQTdPUHpjVGV3cFUwRVNYZHA1RWRuSFh2Vi1fd1MxTmwzZzc0MkRHelF6OXd6WC1ucmp5b1VLZlN6YVV4U25QRUxBUm1lQ1RJQkF1cnQ3cXB1SjBHVWk1eTBuT2NSaDU3Vm9MSXU5bXZQbXlOTEZhSzQ3bTJVN2JZWVZ1Zw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 3,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 2,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "hyundai",
+        "count": 3
+      }
+    ],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 351,
+    "dup_title": 118,
+    "too_old": 104,
+    "gate1_blocked": 87,
+    "gate2_blocked": 32,
+    "passed": 10,
+    "pass_rate": "4.3%",
+    "gate2_block_rate": "13.7%",
+    "gate2_samples": [
+      "Air Products and Chemicals, Inc. Reports Compensatory Arrangements for Chief Financial Officer - Nas",
+      "Air Products & Chemicals Inc. stock rises Thursday, still underperforms market - MarketWatch",
+      "Air Products & Chemicals Inc. stock underperforms Tuesday when compared to competitors - MarketWatch",
+      "NEL ASA (D7G.DU) Analyst Insights, Price Targets & Recommendations - Yahoo Finance - Yahoo! Finance ",
+      "NEL ASA (D7G.DU) Seasonal returns chart - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 3 則事件，焦點為現代汽車相關動態：「Hyundai Motor, Kia Sales Plunge 20% at Overseas Productio...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Hyundai Motor, Kia Sales Plunge 20% at Overseas Production Bases; BYD Overtak...",
+        "level": "green"
+      },
+      {
+        "text": "Hyundai, Kia feel China's squeeze abroad - The Korea Herald",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
