@@ -1,0 +1,16 @@
+{
+  "total_raw": 351,
+  "dup_title": 100,
+  "no_date": 0,
+  "too_old": 100,
+  "gate1_fail": 88,
+  "gate2_fail": 34,
+  "passed": 29,
+  "gate2_samples": [
+    "Bernstein Adjusts Price Target on Air Products and Chemicals to $348 From $375 - marketscreener.com",
+    "Air Products & Chemicals Inc. stock rises Thursday, still underperforms market - MarketWatch",
+    "NEL ASA (D7G.DU) Seasonal returns chart - Yahoo Finance UK",
+    "ITM Power Plc (ITMPF) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "ITM Power (AIM:ITM) Stock May Still Look Rich On Sales - Simply Wall St"
+  ]
+}
