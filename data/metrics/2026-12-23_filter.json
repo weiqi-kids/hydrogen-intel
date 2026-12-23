@@ -1,0 +1,16 @@
+{
+  "total_raw": 332,
+  "dup_title": 87,
+  "no_date": 0,
+  "too_old": 93,
+  "gate1_fail": 89,
+  "gate2_fail": 41,
+  "passed": 22,
+  "gate2_samples": [
+    "Bernstein Adjusts Price Target on Air Products and Chemicals to $348 From $375 - marketscreener.com",
+    "NEL ASA (D7G.DU) Seasonal returns chart - Yahoo Finance UK",
+    "NEL Options Chain — OSL:NEL - TradingView",
+    "ITM Power PLC Market Cap – LSE:ITM - TradingView",
+    "ITM Power Plc (ITMPF) Stock Price, News, Quote & History - Yahoo! Finance Canada"
+  ]
+}
