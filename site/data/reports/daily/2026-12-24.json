@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T15:12:48.889982Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hyundai-2026-12-24-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hyundai Glovis eyes logistics shift as Hyundai Motor expands US production - The Korea Herald",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5wLVJubElJTGdQYWtzWm11NG5UaS1OcjVDa1hNc0ZxOHdOa2k2RzNIbHdSNGF0WEdhX3lwbW5vUkR4ZXpueE9rd1Z4TW12MG9PSjFRQ1dJSQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "hyundai-2026-12-24-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hyundai Motor India Limited Announces Appointment of Ilsun Yoon as Chief Financial Officer, Effective January 1, 2027 - www.marketscreener.com",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVTZ6OTJUVGUxUW4wb2JEV1FoNEp6SWtKaHJvX2JaWjYyTG94elRWODh6Y1c0U2M1VTdWUW0xNUJSQ21ILUhxVGxTVG9TVGtZZXpfRzd3TUV6NUN0ZS0tc1JFY1R2Nk40UlhPLXBrX3ZRT2QzTnhiQ1Fva0RNNmVWODVxRERrSmhzQXhpc0VULTF4UWZ0a1I4YkE5c0xobHdXdHI4OGpKYVNuaXhPeHdIdzVaQmMwQUhmUHdlZGFwZGtfMWE3QW5YbVJWTFRUSENwTXJFMUlheHl2cktuTzBidWZOay1BaFU?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "hyundai-2026-12-24-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hyundai Motor Group Shares Jump as CES 2027 Robotics, Robotaxi Plans Take Shape - BigGo Finance",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "electrolyzer_capacity"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GWnFZZ2dDQjRGeWY5bllpemFQLWJWeERRTEhFN3lsMjZob0RzSkctQThwVFVOTkFoWlZsU3l3b3ViaXVVRVpqaVVYZ3UwaTl5SVUzbXlpZ0dYWl9NLTAwVGNGcTVpQ1MtU2JKTVZ3RDFLb096ZkE?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "toyota-2026-12-24-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Toyota offers to supply Nissan with hybrid technology, according to Reuters - Quartz",
+      "companies": [
+        "toyota"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4yU2xaZDdfOU8xNUdxc3FwVnNBQm84NkR4ak9YbFdZb2FkVXg3OS1ieHZxeUVWWkpTYTJOeTRILXMwVDgyQllpZ3JGMnVKdVA3XzlCQThGRUNPR1g5X3l4YWNLcTVKcnFrOHJPVl9WSHNsVkpy?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-24-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Avalon revives 130 MW green hydrogen project in Spain",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "green_hydrogen_cost",
+        "electrolyzer_capacity"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.pv-magazine.com/2026/12/24/avalon-revives-130-mw-green-hydrogen-project-in-spain/"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "electrolyzer_capacity": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "green_hydrogen_cost": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 5,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 4,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "hyundai",
+        "count": 3
+      },
+      {
+        "id": "toyota",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "electrolyzer_capacity",
+        "count": 2
+      },
+      {
+        "id": "green_hydrogen_cost",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 351,
+    "dup_title": 107,
+    "too_old": 105,
+    "gate1_blocked": 88,
+    "gate2_blocked": 35,
+    "passed": 16,
+    "pass_rate": "6.6%",
+    "gate2_block_rate": "14.3%",
+    "gate2_samples": [
+      "Air Products and Chemicals Inc. (APD) futures: Live market data and trading guide - WEEX",
+      "Bernstein Adjusts Price Target on Air Products and Chemicals to $348 From $375 - marketscreener.com",
+      "Air Products & Chemicals Inc. stock rises Thursday, still underperforms market - MarketWatch",
+      "NEL Options Chain — OSL:NEL - TradingView",
+      "ITM Power PLC Market Cap – LSE:ITM - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 5 則事件，焦點為現代汽車、豐田相關動態：「Hyundai Glovis eyes logistics shift as Hyundai Motor expa...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Hyundai Glovis eyes logistics shift as Hyundai Motor expands US production - ...",
+        "level": "green"
+      },
+      {
+        "text": "Hyundai Motor India Limited Announces Appointment of Ilsun Yoon as Chief Fina...",
+        "level": "green"
+      },
+      {
+        "text": "綠氫成本話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

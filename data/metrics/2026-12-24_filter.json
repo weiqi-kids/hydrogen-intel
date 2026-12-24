@@ -1,0 +1,16 @@
+{
+  "total_raw": 351,
+  "dup_title": 107,
+  "no_date": 0,
+  "too_old": 105,
+  "gate1_fail": 88,
+  "gate2_fail": 35,
+  "passed": 16,
+  "gate2_samples": [
+    "Air Products and Chemicals Inc. (APD) futures: Live market data and trading guide - WEEX",
+    "Bernstein Adjusts Price Target on Air Products and Chemicals to $348 From $375 - marketscreener.com",
+    "Air Products & Chemicals Inc. stock rises Thursday, still underperforms market - MarketWatch",
+    "NEL Options Chain — OSL:NEL - TradingView",
+    "ITM Power PLC Market Cap – LSE:ITM - TradingView"
+  ]
+}

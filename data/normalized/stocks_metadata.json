@@ -1,20 +1,20 @@
 {
   "air_liquide": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-23",
-    "count": 6932,
+    "latest": "2026-12-24",
+    "count": 6933,
     "history_complete": true
   },
   "linde": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-23",
-    "count": 6785,
+    "latest": "2026-12-24",
+    "count": 6786,
     "history_complete": true
   },
   "air_products": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-23",
-    "count": 6785,
+    "latest": "2026-12-24",
+    "count": 6786,
     "history_complete": true
   },
   "nel": {
@@ -25,8 +25,8 @@
   },
   "itm_power": {
     "earliest": "2004-06-11",
-    "latest": "2026-12-23",
-    "count": 5708,
+    "latest": "2026-12-24",
+    "count": 5709,
     "history_complete": true
   },
   "siemens_energy": {
@@ -43,32 +43,32 @@
   },
   "plug_power": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-23",
-    "count": 6785,
+    "latest": "2026-12-24",
+    "count": 6786,
     "history_complete": true
   },
   "bloom_energy": {
     "earliest": "2018-07-25",
-    "latest": "2026-12-23",
-    "count": 2116,
+    "latest": "2026-12-24",
+    "count": 2117,
     "history_complete": true
   },
   "ballard": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-23",
-    "count": 6785,
+    "latest": "2026-12-24",
+    "count": 6786,
     "history_complete": true
   },
   "fuelcell": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-23",
-    "count": 6785,
+    "latest": "2026-12-24",
+    "count": 6786,
     "history_complete": true
   },
   "cummins": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-23",
-    "count": 6785,
+    "latest": "2026-12-24",
+    "count": 6786,
     "history_complete": true
   },
   "chart": {
@@ -79,14 +79,14 @@
   },
   "hyundai": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-23",
-    "count": 6742,
+    "latest": "2026-12-24",
+    "count": 6743,
     "history_complete": true
   },
   "toyota": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-23",
-    "count": 6729,
+    "latest": "2026-12-24",
+    "count": 6730,
     "history_complete": true
   },
   "nikola": {

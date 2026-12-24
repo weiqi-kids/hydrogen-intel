@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-24",
+  "total_events": 5,
+  "by_company": {
+    "hyundai": {
+      "count": 3,
+      "sentiment_avg": 0.17
+    },
+    "toyota": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "electrolyzer_capacity": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "green_hydrogen_cost": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}
