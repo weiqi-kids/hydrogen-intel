@@ -85,8 +85,8 @@
   },
   "toyota": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-24",
-    "count": 6730,
+    "latest": "2026-12-25",
+    "count": 6731,
     "history_complete": true
   },
   "nikola": {

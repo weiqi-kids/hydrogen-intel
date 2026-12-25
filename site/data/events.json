@@ -1,5 +1,23 @@
 [
   {
+    "id": "siemens_energy-2026-12-25-001",
+    "date": "2026-12-25",
+    "companies": [
+      "siemens_energy"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "Could Excitation System Growth Alter The Investment Case For Siemens Energy (XTRA:ENR)? - Simply Wall St",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxORmFyQk9TMm40alc0ZkV0d1FyeDFzaUhtY2FCMGM4X3R3M0NFWUlkSDl1QTR1VDlJZWdxczE3VmhpYklhajNpZFBGN0NFTWxGMGo4ZUh4MDRzeDFYdTUwM3dpU3lUVTlDczRzbU1VOX",
+    "sources": [
+      {
+        "name": "siemens_energy",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORmFyQk9TMm40alc0ZkV0d1FyeDFzaUhtY2FCMGM4X3R3M0NFWUlkSDl1QTR1VDlJZWdxczE3VmhpYklhajNpZFBGN0NFTWxGMGo4ZUh4MDRzeDFYdTUwM3dpU3lUVTlDczRzbU1VOXBkR2tRRldNUWdVVGppNmZwYzNEdUF2aWNpZl9fR2lma1doWk1zTFBKNFZpdXpWSEtZcnU4ZmkwQklacmhHeEVHSjhPSU1PSWNEOVZwbDIwdHFKbldGOVhoRF9DRm92bzJ0WFNCc3FHREPSAd4BQVVfeXFMUEFYRUs3U1FfeHpUUi12N2RXQ1c4M0MxQ1hWbnBlU3VVZDJaWUFhT01iV190Tll2aks2ampOUlljc0g0c181UmJhVVptaDRkOHgwalRtSDJEbWVtZEZjemo3ZkxRQzlwQ0JpWDQ5ZjJ3LVlXcnpHWnRrMXdmcDJ3UVhDS3lfMDNsX3hReG52cVNhSmU0WDh1RE51TjIyQ1JqUENvZXh3bTg0UGNRa1RFQldrRkFVWU5YUTgwUFNscDBSSUJ0czJJeGdDNHRkdU93am9Pd3FnWFZ5bmUtSFh3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "hyundai-2026-12-24-001",
     "date": "2026-12-24",
     "companies": [
@@ -88,6 +106,96 @@
       {
         "name": "pv_magazine",
         "url": "https://www.pv-magazine.com/2026/12/24/avalon-revives-130-mw-green-hydrogen-project-in-spain/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-006",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "electrolyzer_capacity"
+    ],
+    "impact": "neutral",
+    "title": "De Nora to supply cells for Repsol's 150 MW Tarragona electrolyzer - energynews.pro",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNYlFRU1hsQV9GVG8xODJTMFZZRHkxUGZyb0lOMzNGdkRUSlE4WjJvSTFyd3dQaG1MbTROVHMyamd5elllMU8tNldMRGp5UnV6cVVzZERFY2c2TndSaVF1cFI4alBLSUNPSVl4THpWSl",
+    "sources": [
+      {
+        "name": "thyssenkrupp_nucera",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYlFRU1hsQV9GVG8xODJTMFZZRHkxUGZyb0lOMzNGdkRUSlE4WjJvSTFyd3dQaG1MbTROVHMyamd5elllMU8tNldMRGp5UnV6cVVzZERFY2c2TndSaVF1cFI4alBLSUNPSVl4THpWSlZGdkJITEM2WUliMUR4emRLd3BSNzNqMnN4YnpCUmRPejl3UQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-2026-12-24-007",
+    "date": "2026-12-24",
+    "companies": [
+      "hyundai"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Hyundai and Genesis Recall 14,801 Vehicles for Incorrectly Produced Rear Lower Control Arms - autoevolution",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMGFBMTloeGxCTnBhenRIYjg1MWZGdXpjUlk0MzNBcUQ1M21hajR3dDE2NHN1OURWNGxtWVVobDRqNzFrMkF6MzJsZS10T05FZW8wTjNuS2Itd3IwQVJhMTc1ZnBtTGRWWTVabVMzWU",
+    "sources": [
+      {
+        "name": "hyundai",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMGFBMTloeGxCTnBhenRIYjg1MWZGdXpjUlk0MzNBcUQ1M21hajR3dDE2NHN1OURWNGxtWVVobDRqNzFrMkF6MzJsZS10T05FZW8wTjNuS2Itd3IwQVJhMTc1ZnBtTGRWWTVabVMzWUt2TTJOSHJlbktkRUhXTG1NUzNQZlpiMW1LSmhVeWtNbTBsUjdoWk0welNDOVlMZDYtRkp5Zl9JekdQYW05X0ZVYXhLV3VHT2RBWmI2SG1zUDEwenNrRFhFbEtBaFNCNWhnY05F?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "toyota-2026-12-24-008",
+    "date": "2026-12-24",
+    "companies": [
+      "toyota"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Toyota to lift 2027 global output to 10 mil units on strong hybrid demand - Japan Today",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOVUx5b09mQXNtd0dtZGtkblNja0hCc2dHYnJ2b3NOcTlJMmtLQ21OamVIcE1VMUxJUjdIS3p4SDViY09wRXllNHJRQVB0MHBSazdyWEhpdlhJZkRSbXNMcERIRGxDcFRiTU5tdnNpMU",
+    "sources": [
+      {
+        "name": "toyota",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVUx5b09mQXNtd0dtZGtkblNja0hCc2dHYnJ2b3NOcTlJMmtLQ21OamVIcE1VMUxJUjdIS3p4SDViY09wRXllNHJRQVB0MHBSazdyWEhpdlhJZkRSbXNMcERIRGxDcFRiTU5tdnNpMUpGOHVCN1d3dW9jWFhfb3BpbjJ2bUNDa0VMVm1idjRxV3NOUDJSV1pVZkN4Q1ViWmU4Q0RveDhabV8yZ0RDeVNRWkFmTGNFUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "toyota-2026-12-24-009",
+    "date": "2026-12-24",
+    "companies": [
+      "toyota"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "Toyota reduces shifts at Cambridge plant amid ]chip shortage] - The Record",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWmRXN2tJbGc5M3RkenVvTEVZejhMVk8xa29NNTRLeUVkcnBhemdQa3YySk5SVzRYX0MtcFJvTzhCcjNEY01sdDNnSkFqbk5WSjRza0FXMHZQdEw4OG56VWkzWE94Tm45UmU4Q0tST2",
+    "sources": [
+      {
+        "name": "toyota",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWmRXN2tJbGc5M3RkenVvTEVZejhMVk8xa29NNTRLeUVkcnBhemdQa3YySk5SVzRYX0MtcFJvTzhCcjNEY01sdDNnSkFqbk5WSjRza0FXMHZQdEw4OG56VWkzWE94Tm45UmU4Q0tST2FJeUhVTHZPZzE4bW9JUklIbzllNDJXUnNEdjZKV0trd2JTQThOckpBU1FTeFpjRlNKbUROOFFzQ1hCOGlXdEJ5ckxHYjRkMHg3MkNrQzdXM3ljWUxMTUZ3QTVja05DSkd2RFlUMUtvNlAxSTZKZ0FfbUx6ejZCLU9IODFrOA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-010",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "green_hydrogen_cost"
+    ],
+    "impact": "neutral",
+    "title": "Spain Opens New Consultation on 130MW Jaulón Green Hydrogen Project",
+    "summary": "",
+    "sources": [
+      {
+        "name": "fuelcellsworks",
+        "url": "https://fuelcellsworks.com/2026/12/24/green-hydrogen/spain-opens-new-consultation-on-130mw-jaulon-green-hydrogen-project",
         "type": "rss"
       }
     ]
@@ -469,6 +577,43 @@
       {
         "name": "cleantechnica",
         "url": "https://cleantechnica.com/2026/12/23/new-solar-panels-leave-the-electrolyzer-take-the-green-hydrogen/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "air_products-2026-12-23-022",
+    "date": "2026-12-23",
+    "companies": [
+      "air_products",
+      "chart"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Air Products and Chemicals, Inc. (APCD.VI) Seasonal returns chart - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iQ0lwRFVjVVlpZlVmUDFNSUxOdzZYcmg1OGZOekp3OVhQQ1JZeUZjMXg3UW5FRUZDbTlDWTNCbHZzLUZpbHlJUmQ4SEpHTjA1M2ZFYldQaVRXbjBleWg1UGxubnpKQQ?oc=5\" targe",
+    "sources": [
+      {
+        "name": "air_products",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iQ0lwRFVjVVlpZlVmUDFNSUxOdzZYcmg1OGZOekp3OVhQQ1JZeUZjMXg3UW5FRUZDbTlDWTNCbHZzLUZpbHlJUmQ4SEpHTjA1M2ZFYldQaVRXbjBleWg1UGxubnpKQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-2026-12-23-023",
+    "date": "2026-12-23",
+    "companies": [
+      "hyundai"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "BYD Overtakes Hyundai Motor and Kia in Monthly European Sales for First Time; Hungary Plant Launch Next Year Could Undermine Tariff Barriers - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBEcTFMWWZ0eWRxSnh0Z0JVcEhFVnNUamR3R2FiS01Mb1BWNHJLNkdjYWxtUHVwUk9FYTJmMDAxZTJBak5NU2RNUTNCN1lrTWowX0Z5cUZPRXFvbkVLU0tFQ1NtS01BdTRrTHRUbWVFU2",
+    "sources": [
+      {
+        "name": "hyundai",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEcTFMWWZ0eWRxSnh0Z0JVcEhFVnNUamR3R2FiS01Mb1BWNHJLNkdjYWxtUHVwUk9FYTJmMDAxZTJBak5NU2RNUTNCN1lrTWowX0Z5cUZPRXFvbkVLU0tFQ1NtS01BdTRrTHRUbWVFU2U5N3FFUWc?oc=5",
         "type": "rss"
       }
     ]
@@ -943,6 +1088,24 @@
       {
         "name": "hydrogen_fuel_news",
         "url": "https://www.hydrogenfuelnews.com/green-hydrogen-approval-moves-creca-project-at-chapelcross-closer-to-delivery/8577348/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-2026-12-22-027",
+    "date": "2026-12-22",
+    "companies": [
+      "hyundai"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Hyundai Motor Group to Preview SDV, Autonomous Driving and Robotics Technologies at Pleos 27 Developer Conference. | News - Hyundai Motor Group",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNQjJHLXJvZEJtRHctOHp4c3c2bnZsY1JjdWFvN0JzNTZ2YjJWelVCWno2MVY3Y1J6RVFqTVpzdjJaSHhacWFyaUpLeHJ4Q0Qwbk9tZXhfdzNqcFA0MWpXWlJqWU5EbXBjcE8zelR6Wm",
+    "sources": [
+      {
+        "name": "hyundai",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQjJHLXJvZEJtRHctOHp4c3c2bnZsY1JjdWFvN0JzNTZ2YjJWelVCWno2MVY3Y1J6RVFqTVpzdjJaSHhacWFyaUpLeHJ4Q0Qwbk9tZXhfdzNqcFA0MWpXWlJqWU5EbXBjcE8zelR6WmEzdy1Sc01Zd2JiMG9tZDFfTkJiUHZFZjJ3OUZpSHZLOC11aWJGenh5cl9Fbm1scTJaR2VINA?oc=5",
         "type": "rss"
       }
     ]
@@ -1426,6 +1589,24 @@
     "topics": [],
     "impact": "neutral",
     "title": "Kia to Unveil Vision for Future Mobility at CES 2027 - Hyundai Motor Group",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNS1NrcnJmZVAxUXJNSVF6WEZJTlQ2ZENmMXNkZzltcGxJTERxc2x4Mmk3THdvVDdWQkVQU1NwMTBaR09ub2NEY2p6S3ZuaHVqYVdNelRjQ2ZpWmpranVyNTMxMHkyZlFKeW10bTAzbH",
+    "sources": [
+      {
+        "name": "hyundai",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS1NrcnJmZVAxUXJNSVF6WEZJTlQ2ZENmMXNkZzltcGxJTERxc2x4Mmk3THdvVDdWQkVQU1NwMTBaR09ub2NEY2p6S3ZuaHVqYVdNelRjQ2ZpWmpranVyNTMxMHkyZlFKeW10bTAzbHIwamhFeUJfeGhXLXVrakt6c3ptbw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-2026-12-20-007",
+    "date": "2026-12-20",
+    "companies": [
+      "hyundai"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Kia to Unveil Vision for Future Mobility at CES 2027 | News - Hyundai Motor Group",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNS1NrcnJmZVAxUXJNSVF6WEZJTlQ2ZENmMXNkZzltcGxJTERxc2x4Mmk3THdvVDdWQkVQU1NwMTBaR09ub2NEY2p6S3ZuaHVqYVdNelRjQ2ZpWmpranVyNTMxMHkyZlFKeW10bTAzbH",
     "sources": [
       {
@@ -1958,6 +2139,24 @@
       {
         "name": "hydrogen_fuel_news",
         "url": "https://www.hydrogenfuelnews.com/hydrogen-production-at-repsol-s-tarragona-site-advances-with-thyssenkrupp-nucera/8577326/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "itm_power-2026-12-18-025",
+    "date": "2026-12-18",
+    "companies": [
+      "itm_power"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "ITM Power Announces Sir Warren East’s Departure From Board Effective Jan. 1, 2027 - The Globe and Mail",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcGpteHRtLWE4eHhyZkRjQUJxRk1ISnNfaXZ0UV8tUXB2QVZZYUgwZDN0SkQ1cnBjRW1FcC1fOHBNR2FBRmdQaGNibXp1QnRRUU9nVlBWbUc3YWduYmhBbEkwTGoxMHRnZ2xOUlBpRG",
+    "sources": [
+      {
+        "name": "itm_power",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcGpteHRtLWE4eHhyZkRjQUJxRk1ISnNfaXZ0UV8tUXB2QVZZYUgwZDN0SkQ1cnBjRW1FcC1fOHBNR2FBRmdQaGNibXp1QnRRUU9nVlBWbUc3YWduYmhBbEkwTGoxMHRnZ2xOUlBpRGNrRjJPdUk4OEcwT1ZPV3NGSWdaQWxPUXFMczluNkZ4VHNRdTJobGtaUzhlbEMteDhXSzlURzRWQUptQ1ZVWHlPSFVRdF9KeGx4WjRET1pjOVpINFFvY3R1RVY2eUctWG8tRGhBOTZGZmZVanpWTnlJaHBVYlF2VTByX25mUnZ4cFlvTER5X2ZV?oc=5",
         "type": "rss"
       }
     ]

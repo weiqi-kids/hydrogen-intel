@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T15:18:54.681911Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "siemens_energy-2026-12-25-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Could Excitation System Growth Alter The Investment Case For Siemens Energy (XTRA:ENR)? - Simply Wall St",
+      "companies": [
+        "siemens_energy"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORmFyQk9TMm40alc0ZkV0d1FyeDFzaUhtY2FCMGM4X3R3M0NFWUlkSDl1QTR1VDlJZWdxczE3VmhpYklhajNpZFBGN0NFTWxGMGo4ZUh4MDRzeDFYdTUwM3dpU3lUVTlDczRzbU1VOXBkR2tRRldNUWdVVGppNmZwYzNEdUF2aWNpZl9fR2lma1doWk1zTFBKNFZpdXpWSEtZcnU4ZmkwQklacmhHeEVHSjhPSU1PSWNEOVZwbDIwdHFKbldGOVhoRF9DRm92bzJ0WFNCc3FHREPSAd4BQVVfeXFMUEFYRUs3U1FfeHpUUi12N2RXQ1c4M0MxQ1hWbnBlU3VVZDJaWUFhT01iV190Tll2aks2ampOUlljc0g0c181UmJhVVptaDRkOHgwalRtSDJEbWVtZEZjemo3ZkxRQzlwQ0JpWDQ5ZjJ3LVlXcnpHWnRrMXdmcDJ3UVhDS3lfMDNsX3hReG52cVNhSmU0WDh1RE51TjIyQ1JqUENvZXh3bTg0UGNRa1RFQldrRkFVWU5YUTgwUFNscDBSSUJ0czJJeGdDNHRkdU93am9Pd3FnWFZ5bmUtSFh3?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "siemens_energy",
+        "count": 1
+      }
+    ],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 331,
+    "dup_title": 104,
+    "too_old": 97,
+    "gate1_blocked": 81,
+    "gate2_blocked": 38,
+    "passed": 11,
+    "pass_rate": "4.8%",
+    "gate2_block_rate": "16.7%",
+    "gate2_samples": [
+      "Bernstein Adjusts Price Target on Air Products and Chemicals to $348 From $375 - marketscreener.com",
+      "Air Products and Chemicals Inc. (APD) futures: Live market data and trading guide - WEEX",
+      "NEL ASA (NLLSF) Stock Price and Data - Business Insider",
+      "NEL Options Chain — OSL:NEL - TradingView",
+      "ITM Power PLC Market Cap – LSE:ITM - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為西門子能源相關動態：「Could Excitation System Growth Alter The Investment Case ...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Could Excitation System Growth Alter The Investment Case For Siemens Energy (...",
+        "level": "green"
+      },
+      {
+        "text": "西門子能源為今日主要關注企業。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
