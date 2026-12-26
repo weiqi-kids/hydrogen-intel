@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T14:32:27.102077Z",
+  "top_events": [],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 0,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 350,
+    "dup_title": 118,
+    "too_old": 109,
+    "gate1_blocked": 84,
+    "gate2_blocked": 37,
+    "passed": 2,
+    "pass_rate": "0.9%",
+    "gate2_block_rate": "15.9%",
+    "gate2_samples": [
+      "Bernstein Adjusts Price Target on Air Products and Chemicals to $348 From $375 - marketscreener.com",
+      "Air Products and Chemicals Inc. (APD) futures: Live market data and trading guide - WEEX",
+      "NEL ASA (NLLSF) Stock Price and Data - Business Insider",
+      "NEL Options Chain — OSL:NEL - TradingView",
+      "ITM Power PLC Market Cap – LSE:ITM - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "2026-12-26 無氫能產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "signals": [
+      {
+        "text": "今日無重大異常訊號，產業動態平穩。",
+        "level": "green"
+      },
+      {
+        "text": "建議持續監控後續發展動態。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
